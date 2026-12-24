@@ -1,0 +1,19 @@
+{
+  "viewport": [1440, 800],
+  "gestures": [
+    {"id": "G1", "name": "switch interval to Month", "keeps_items": false,
+     "do": ["click 1265,33"], "undo": ["click 1325,33"]},
+    {"id": "G2", "name": "click the Renewables row to chart it", "keeps_items": false,
+     "do": ["click 80,606"], "undo": ["click 80,576"]},
+    {"id": "G3", "name": "hide Coal with the legend", "keeps_items": true,
+     "do": ["click 496,73"], "undo": ["click 496,73"]},
+    {"id": "G4", "name": "hover a column to compare the same time in both years", "keeps_items": true,
+     "do": ["hover 303,320"], "undo": ["hover 1430,460"]},
+    {"id": "G5", "name": "hover the before/after line chart", "keeps_items": true,
+     "do": ["hover 990,620"], "undo": ["hover 1430,460"]},
+    {"id": "G6", "name": "click the France row (after scrolling down) to chart it", "keeps_items": false,
+     "do": ["scroll 720,700 300", "click 767,541"], "undo": ["click 80,276", "scroll 720,400 -300"]},
+    {"id": "G7", "name": "click a renewables column segment to chart it", "keeps_items": false,
+     "do": ["click 303,300"], "undo": ["click 303,300"]}
+  ]
+}

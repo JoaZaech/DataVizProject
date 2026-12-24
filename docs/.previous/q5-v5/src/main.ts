@@ -1,0 +1,118 @@
+// Low wind, low sun: the reader defines a low day, sees what made up the gap, and drills from a month to its days.
+import { page, type PanelBox, type State, type Ui } from "../../kit/kit";
+import { drawCalendar } from "./charts/calendar";
+import { drawFill } from "./charts/fill";
+import { drawMonths, type Sort } from "./charts/months";
+import { drawCard, drawSupply } from "./charts/supply";
+import { loadDays } from "./data";
+import { START, changes, gap, histogram, isLow, shareUnder, typical, lowMonths, monthAround, usual, type Day, type Def } from "./model/q5";
+import "./q5.css";
+
+const days = loadDays();
+const years = [...new Set(days.map((d) => d.year))];
+let def: Def = { ...START };
+let sort: Sort = "first";
+
+// the comparison is worked out once per definition, not on every redraw
+let cached = "", base = usual(days, def), moved = changes(days, def, base);
+function compared() {
+  const key = JSON.stringify(def);
+  if (key !== cached) { cached = key; base = usual(days, def); moved = changes(days, def, base); }
+  return { base, moved };
+}
+
+const NAME = { both: "Both", wind: "Wind", sun: "Solar" };
+const count = () => days.filter((d) => isLow(d, def)).length;
+const open = (s: State) => s.selected !== null;
+
+let state: State;
+const ui: Ui = page({
+  title: "Low-wind, low-sun days",
+  unit: () => `${count()} of ${days.length.toLocaleString("en")} days`,
+  panels: [
+    { id: "main", title: (s) => (open(s) ? "What supplied this month" : "What made up the gap"), unit: (s) => (open(s) ? "GWh/day" : "GWh a day, low days vs. usual") },
+    { id: "side", title: (s) => (open(s) ? "This day" : "Months with low days"), unit: (s) => (open(s) ? "" : s.period) },
+    { id: "cal", title: "When they happened", unit: "low days dark · click a day" },
+  ],
+  layout: { areas: ["main side", "cal cal"], columns: "minmax(0, 2.3fr) minmax(0, 1fr)", rows: "minmax(0, 1fr) 190px" },
+  note: "Source: SMARD",
+  selectionLabel: () => "← Overview",
+  draw(next, panels) {
+    state = next;
+    draw(panels);
+    if (JSON.stringify(def) !== JSON.stringify(START)) document.querySelector(".k-reset")!.classList.remove("off");
+  },
+});
+
+/** The charts of a view are kept between redraws; switching view empties the panel first. */
+function view(box: PanelBox, name: string) {
+  if (box.el.dataset.view !== name) { box.el.replaceChildren(); box.el.dataset.view = name; }
+  return box;
+}
+
+function draw(panels: Record<string, PanelBox>) {
+  const { base, moved } = compared();
+  const low = days.filter((d) => isLow(d, def));
+  const year = state.period;
+  drawCalendar(panels.cal, days, def, year, state.selected, ui);
+
+  if (state.selected !== null) {
+    const shown = monthAround(days, state.selected);
+    const read = (d: Day) => drawCard(view(panels.side, "card"), d, base[days.indexOf(d)], def);
+    drawSupply(view(panels.main, "supply"), shown, def, state.selected, read, ui);
+    return;
+  }
+  drawFill(view(panels.main, "fill"), [
+    { year: "", label: "All years", gap: gap(low, moved) },
+    ...years.map((y) => ({ year: String(y), label: String(y), gap: gap(low, moved, y) })),
+  ], year, ui);
+  drawMonths(view(panels.side, "months"), lowMonths(low).filter((m) => !year || String(m.year) === year), sort, (s) => { sort = s; ui.set({}); }, ui);
+}
+
+// ---- the definition, in the header so it is in view and can be changed in every view ----
+
+function set(next: Partial<Def>) {
+  def = { ...def, ...next };
+  sync();
+  ui.set({});
+}
+
+const tools = document.querySelector<HTMLElement>(".k-tools")!;
+const controls = document.createElement("div");
+controls.className = "define";
+controls.innerHTML = `
+  <fieldset class="k-control segments"><legend class="k-name">Low</legend><div class="k-options">
+    ${(["both", "wind", "sun"] as const).map((m) => `<label><input type="radio" name="mode" value="${m}"><span>${NAME[m][0].toUpperCase() + NAME[m].slice(1)}</span></label>`).join("")}
+  </div></fieldset>
+  ${([["wind", "Wind"], ["sun", "Solar"]] as const).map(([key, label]) => {
+    const counts = histogram(days, key), tall = Math.max(...counts), year = typical(days, key);
+    return `<div class="threshold" data-of="${key}">
+      <p class="now"><span>${label} ≤ <strong></strong> of demand</span><span class="days"></span></p>
+      <svg viewBox="0 0 ${counts.length} 100" preserveAspectRatio="none" aria-hidden="true">${counts.map((n, i) => `<rect x="${i}" width="0.8" y="${100 - (100 * n) / tall}" height="${(100 * n) / tall}"/>`).join("")}</svg>
+      <input type="range" name="${key}" min="0" max="${counts.length}" step="1" aria-label="${label} threshold, % of demand">
+      <p class="typical">A typical day: ${Math.round(year.winter)} % in winter, ${Math.round(year.summer)} % in summer</p>
+    </div>`;
+  }).join("")}`;
+tools.prepend(controls);
+const input = (name: string) => controls.querySelector<HTMLInputElement>(`input[name="${name}"]`)!;
+
+function sync() {
+  for (const el of controls.querySelectorAll<HTMLInputElement>('input[name="mode"]')) el.checked = el.value === def.mode;
+  for (const key of ["wind", "sun"] as const) {
+    const box = controls.querySelector<HTMLElement>(`[data-of="${key}"]`)!;
+    box.hidden = def.mode !== "both" && def.mode !== key;
+    input(key).value = String(def[key]);
+    const under = `${Math.round(shareUnder(days, key, def[key]))} % of days`;
+    box.querySelector("strong")!.textContent = `${def[key]} %`;
+    box.querySelector(".days")!.textContent = under;
+    box.querySelectorAll("rect").forEach((bar, i) => bar.classList.toggle("in", i < def[key])); // bar i ends at i + 1 %
+    input(key).setAttribute("aria-valuetext", `${def[key]} %, ${under}`);
+  }
+}
+controls.addEventListener("input", (e) => {
+  const el = e.target as HTMLInputElement;
+  set(el.name === "mode" ? { mode: el.value as Def["mode"] } : { [el.name]: Number(el.value) });
+});
+// the header's Reset brings back the thresholds too (captured, so they are set before the kit redraws)
+document.querySelector(".k-reset")!.addEventListener("click", () => { def = { ...START }; sync(); }, true);
+sync();

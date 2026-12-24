@@ -1,0 +1,779 @@
+{
+ "label": "first run",
+ "readers": {
+  "r1": {
+   "I1": "lost nuclear (81 GWh/day) more than matched by swing to net imports (+111) and more renewables (+85.7)",
+   "I3": -156.7,
+   "I4": 85.7,
+   "I5": 111.0,
+   "I6": 33.3,
+   "I8": [
+    "France",
+    "Switzerland",
+    "Austria"
+   ],
+   "I9": "2023-08",
+   "I10": null,
+   "I11": [
+    "Biomass",
+    "Pumped storage",
+    "Other renewable"
+   ]
+  },
+  "r2": {
+   "I1": "lost nuclear (81 to 0) more than offset by swing from net exports to imports (+111) and renewables (+85.7)",
+   "I3": -156.7,
+   "I4": 85.7,
+   "I5": 111.0,
+   "I6": 33.3,
+   "I8": [
+    "France",
+    "Switzerland",
+    "Austria"
+   ],
+   "I9": "2023-08",
+   "I10": null,
+   "I11": [
+    "Other renewable",
+    "Pumped storage",
+    "Biomass"
+   ]
+  },
+  "r3": {
+   "I1": "lost nuclear (-81) more than covered by swing to imports (+111) and renewables (+85.7)",
+   "I3": -156.7,
+   "I4": 85.7,
+   "I5": 111.0,
+   "I6": 33.3,
+   "I8": [
+    "France",
+    "Switzerland",
+    "Austria"
+   ],
+   "I9": "2023-08",
+   "I10": null,
+   "I11": [
+    "Biomass",
+    "Pumped storage",
+    "Other renewable"
+   ]
+  }
+ },
+ "claims": {
+  "I1": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  }
+ },
+ "blind": {
+  "I1": true,
+  "I3": -150,
+  "I4": 100,
+  "I5": 130,
+  "I6": 18,
+  "I8": [
+   "France",
+   "Denmark",
+   "Austria"
+  ],
+  "I9": "2024-07",
+  "I10": [
+   "2023-12"
+  ],
+  "I11": [
+   "Biomass"
+  ]
+ },
+ "shown": {
+  "I3": {
+   "shown": false,
+   "where": "page compares 12 months either side of 15 Apr 2023 only; the whole-record change the data card defines is nowhere"
+  },
+  "I4": {
+   "shown": false,
+   "where": "page compares 12 months either side of 15 Apr 2023 only; the whole-record change the data card defines is nowhere"
+  },
+  "I5": {
+   "shown": false,
+   "where": "page compares 12 months either side of 15 Apr 2023 only; the whole-record change the data card defines is nowhere"
+  },
+  "I6": {
+   "shown": false,
+   "where": "page compares 12 months either side of 15 Apr 2023 only; the whole-record change the data card defines is nowhere"
+  },
+  "I10": {
+   "shown": false,
+   "where": "page ends 15 Apr 2024"
+  }
+ },
+ "steps": {
+  "I3": {
+   "r1": 1,
+   "r2": 1,
+   "r3": 1
+  },
+  "I4": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  },
+  "I5": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  },
+  "I6": {
+   "r1": 1,
+   "r2": 1,
+   "r3": 1
+  },
+  "I8": {
+   "r1": 1,
+   "r2": 1,
+   "r3": 1
+  },
+  "I9": {
+   "r1": 2,
+   "r2": 2,
+   "r3": 2
+  },
+  "I10": {
+   "r1": 2,
+   "r2": 2,
+   "r3": 2
+  },
+  "I11": {
+   "r1": 1,
+   "r2": 1,
+   "r3": 1
+  }
+ },
+ "judges": {
+  "S1": {
+   "N1": {
+    "met": true,
+    "evidence": "change table shows imports +111.0, renewables +85.7, coal -156.7 (coal row below the fold at 1440x800)"
+   },
+   "N2": {
+    "met": true,
+    "evidence": "nuclear -81.0 on the same axis and unit"
+   },
+   "N3": {
+    "met": false,
+    "evidence": "gas, other conventional and demand styled like the candidates; coal row below the fold"
+   },
+   "N4": {
+    "met": true,
+    "evidence": "supply over time, dated week tooltip"
+   },
+   "N5": {
+    "met": true,
+    "evidence": "net imports by country table (needs scroll)"
+   },
+   "N6": {
+    "met": false,
+    "evidence": "no concurrent-change caveat anywhere"
+   },
+   "N7": {
+    "met": true,
+    "evidence": "ranges printed above the time chart, not on the tables"
+   },
+   "N8": {
+    "met": true,
+    "evidence": "pumped storage sub-row under Renewables only"
+   }
+  },
+  "neutral": {
+   "N1": {
+    "met": true,
+    "evidence": "change table shows imports +111.0, renewables +85.7, coal -156.7 (coal row below the fold at 1440x800)"
+   },
+   "N2": {
+    "met": true,
+    "evidence": "nuclear -81.0 on the same axis and unit"
+   },
+   "N3": {
+    "met": false,
+    "evidence": "gas, other conventional and demand styled like the candidates; coal row below the fold"
+   },
+   "N4": {
+    "met": true,
+    "evidence": "supply over time, dated week tooltip"
+   },
+   "N5": {
+    "met": true,
+    "evidence": "net imports by country table (needs scroll)"
+   },
+   "N6": {
+    "met": false,
+    "evidence": "no concurrent-change caveat anywhere"
+   },
+   "N7": {
+    "met": true,
+    "evidence": "ranges printed above the time chart, not on the tables"
+   },
+   "N8": {
+    "met": true,
+    "evidence": "pumped storage sub-row under Renewables only"
+   }
+  }
+ },
+ "numbers": [
+  {
+   "what": "start, source list: net imports change",
+   "shown": 111.0,
+   "truth": 110.963,
+   "tolerance": 0.05
+  },
+  {
+   "what": "start, source list: coal change",
+   "shown": -156.7,
+   "truth": -156.716,
+   "tolerance": 0.05
+  },
+  {
+   "what": "start, country list: France change",
+   "shown": 58.0,
+   "truth": 57.951,
+   "tolerance": 0.05
+  },
+  {
+   "what": "start, source list: demand (grid load) before",
+   "shown": 1281.9,
+   "truth": 1281.912,
+   "tolerance": 0.05
+  },
+  {
+   "what": "Month interval, column tooltip: net imports 1-31 Aug 2023",
+   "shown": 176.2,
+   "truth": 176.184,
+   "tolerance": 0.05
+  },
+  {
+   "what": "Month interval, drawn After line: net imports Dec 2023",
+   "shown": -89.0,
+   "truth": -89.007,
+   "tolerance": 4
+  },
+  {
+   "what": "Coal hidden, drawn column top 13-19 Aug 2023 (shown sources)",
+   "shown": 975.5,
+   "truth": 975.529,
+   "tolerance": 8
+  },
+  {
+   "what": "Renewables row picked, line tooltip: 13-19 Aug 2022",
+   "shown": 497.6,
+   "truth": 497.575,
+   "tolerance": 0.05
+  },
+  {
+   "what": "France row picked, line tooltip: 10-16 Dec 2022",
+   "shown": -58.6,
+   "truth": -58.569,
+   "tolerance": 0.05
+  },
+  {
+   "what": "Day interval, column tooltip: renewables 10 Mar 2024",
+   "shown": 1004.5,
+   "truth": 1004.501,
+   "tolerance": 0.05
+  }
+ ],
+ "page_errors": 0,
+ "notes": [
+  "Desktop 1440x800 only; no touch or narrow screen",
+  "Test marked assumed: the user has not confirmed items or needs",
+  "No contrast persona"
+ ],
+ "found": {
+  "G1": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G2": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G3": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G4": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G5": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G6": {
+   "r1": false,
+   "r2": false,
+   "r3": false
+  },
+  "G7": {
+   "r1": false,
+   "r2": false,
+   "r3": false
+  }
+ },
+ "craft": [
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "Every mark can be identified without going back and forth to a legend",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Stacked columns carry no direct labels; six colours must be matched to the top legend."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Stacked columns carry no direct labels; the six colours are decoded via the checkbox legend above."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "The marks that answer the question stand out most",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Big renewables and coal stacks dominate; imports are thin slivers, and the coal change bar is below the fold."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Dense weekly stacks dominate; small change bars sit lower, and Coal's change is below the fold."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "Views read against each other use the same colour, position and size for the same thing, and a scale that differs says so",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Source colours match across columns, change bars and line; the line chart has its own labelled y ticks."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Before/After panels share one y axis and source colours; other charts carry their own labelled axes."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G1",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Month button is highlighted, Reset appears, and columns are visibly monthly."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Month button is filled dark, Reset appears, columns become monthly."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G1",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Both column panels and the line chart turn monthly; the change table shows whole-period means."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Both stacked panels and the line chart turn monthly; change table holds period means."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G1",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "At 72 ms both column panels stop at November while the month axis runs on to March."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "At 72 ms monthly columns are squeezed into Apr–Nov, disagreeing with month ticks; orange segments float mid-stack."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G1",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Weekly columns are reused as months and slide across; orange segments appear mid-stack inside coal and green."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Weekly columns are reused as months, sliding sideways; import segments travel through the coal stacks."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G2",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "A 'Renewables ×' chip, the retitled line chart and a faintly shaded row show the pick."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "'Renewables ×' chip, shaded Renewables row and retitled line chart."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G2",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Line chart and table follow Renewables, but the supply columns do not emphasise it and nothing says why."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Line chart and row change, but Renewables is not emphasised in the Supply over time stacks."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G2",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "At 73-146 ms tick labels overlap (400/200) and flattened lines do not match the new y axis."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "At 73 and 146 ms y ticks are unevenly spaced and labels overprint while lines are drawn."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G2",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "The net imports line morphs into the renewables line, a different series, and turns green."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Net imports lines morph into Renewables lines, a different series."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G3",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Coal is unchecked and struck through in the legend, Reset appears, coal segments are gone."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Coal unchecked and struck through, Reset shown, brown segments gone."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G3",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": null,
+     "evidence": "Columns drop coal, but the table's coal row is below the fold, so its state cannot be seen."
+    },
+    "craft": {
+     "met": null,
+     "evidence": "Stacks drop Coal, but the change table's Coal row is below the fold, so its treatment is unseen."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G3",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Segments and y ticks move together towards the new scale; mid-frame gaps are where coal was removed."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Axis eases from 2,000 to 1,500 together with the segments sliding down."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G3",
+   "ask": "Every item can be followed; none is covered on the way",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Remaining segments slide down in their own columns without overlapping or hiding one another."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Columns keep their x positions; remaining segments slide down without covering one another."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G3",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Same columns keep their x position and settle only because coal was removed and the scale changed."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Same segments settle downward because Coal was removed from the stacks."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G4",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Tooltip sits between the two outlined August columns; it hides other columns but not those compared."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Tooltip sits between the two outlined August columns, covering neighbouring weeks but neither compared column."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G4",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Matching August columns are outlined in both panels and the tooltip names both weeks."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Matching columns outlined in both years; tooltip names both week ranges."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G4",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Both column panels mark the week, but the net imports line chart below shows no marker."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Net imports line chart shows no marker for the hovered August week."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G5",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Tooltip sits right of the two August dots; it hides some later line, not the compared points."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Both hovered August points stay visible; tooltip covers only later line segments."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G5",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Guide line, two dots and a tooltip with both dates show the hovered week."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Guide line, two dots and a tooltip with both week ranges."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G5",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Line chart marks the August week, but neither supply column panel outlines it."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Supply over time shows no outline on the August week picked in the line chart."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G6",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Line chart is retitled 'France: before and after'; France row is very faintly shaded."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Line chart retitled 'France: before and after'; France row faintly shaded."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G6",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Country table row and line chart both show France; the other views are by source, not country."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "France shows in both the country table row and the line chart, the views holding countries."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G6",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "At 73 ms y ticks are bunched unevenly and lines overshoot 100, unlike the settled France values."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "At 73 ms y ticks bunch unevenly (100/50, −50/−100) under mid-morph lines."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G6",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "The net imports line morphs into the France line, a different item."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Net imports lines morph into France lines, a different item."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G7",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "'Renewables ×' chip, retitled line chart and shaded table row show the selection."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "'Renewables ×' chip, shaded row and Renewables line chart."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G7",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Columns only outline the August week; renewables segments are not highlighted as the picked series."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Stacks don't emphasise Renewables, and the line chart marks no point for the outlined week."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G7",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "At 75-151 ms tick labels collide and flattened lines disagree with the 0-1,200 axis."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "At 75 and 151 ms y tick labels overprint and spacing is uneven."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G7",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "The net imports line morphs into the renewables line, a different series."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Net imports lines morph into Renewables lines, a different series."
+    }
+   }
+  }
+ ]
+}

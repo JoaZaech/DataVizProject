@@ -1,0 +1,25 @@
+{
+  "viewport": [1440, 800],
+  "gestures": [
+    {"id": "G1", "name": "choose a year on its column", "keeps_items": true,
+     "do": ["click 182,230"], "undo": ["click 1391,33"]},
+    {"id": "G2", "name": "drag a run of months on the monthly chart", "keeps_items": true,
+     "do": ["drag 900,200 973,200"], "undo": ["click 1391,33"]},
+    {"id": "G3", "name": "move the month window back a year", "keeps_items": true,
+     "do": ["drag 1304,200 1122,200"], "undo": ["click 1391,33"]},
+    {"id": "G4", "name": "click one month", "keeps_items": true,
+     "do": ["click 958,200"], "undo": ["click 1391,33"]},
+    {"id": "G5", "name": "pick the first month in From", "keeps_items": true,
+     "do": ["type 999,33 Apr 2023", "drag 600,780 606,780"], "undo": ["click 1391,33"]},
+    {"id": "G6", "name": "show all years", "keeps_items": true,
+     "do": ["click 857,34"], "undo": ["click 1391,33"]},
+    {"id": "G7", "name": "highlight a neighbour from the Imports list", "keeps_items": true,
+     "do": ["hover 200,458"], "undo": ["hover 1,1"]},
+    {"id": "G8", "name": "highlight a neighbour from the Net list", "keeps_items": true,
+     "do": ["hover 870,484"], "undo": ["hover 1,1"]},
+    {"id": "G9", "name": "read a month on hover", "keeps_items": true,
+     "do": ["hover 958,200"], "undo": ["hover 1,1"]},
+    {"id": "G10", "name": "carry the chosen months to Analysis", "keeps_items": false,
+     "do": ["drag 900,200 973,200", "click 1313,33"], "undo": ["click 1237,33", "click 1391,33"]}
+  ]
+}

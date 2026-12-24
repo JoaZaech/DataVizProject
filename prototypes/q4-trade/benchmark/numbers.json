@@ -1,0 +1,62 @@
+[
+ {
+  "what": "Start: yearly column 2023, printed label (TWh)",
+  "shown": -8.6,
+  "truth": -8.566,
+  "tolerance": 0.05
+ },
+ {
+  "what": "Start: monthly column Aug 2023, read off the y axis (TWh)",
+  "shown": -5.5,
+  "truth": -5.462,
+  "tolerance": 0.25
+ },
+ {
+  "what": "After clicking the 2022 column: Exports 2022, Switzerland (TWh)",
+  "shown": 17.1,
+  "truth": 17.063,
+  "tolerance": 0.05
+ },
+ {
+  "what": "After dragging Apr-Sep 2023: Imports, France (TWh)",
+  "shown": 7.8,
+  "truth": 7.808,
+  "tolerance": 0.05
+ },
+ {
+  "what": "After All years: Net balance 2021-2025, France (TWh)",
+  "shown": -49.1,
+  "truth": -49.103,
+  "tolerance": 0.05
+ },
+ {
+  "what": "After From = Apr 2023: Net balance Apr 2023-Dec 2025, France (TWh)",
+  "shown": -50.6,
+  "truth": -50.609,
+  "tolerance": 0.05
+ },
+ {
+  "what": "Hover Jun 2023: tooltip Imports (TWh)",
+  "shown": 6.2,
+  "truth": 6.384,
+  "tolerance": 0.05
+ },
+ {
+  "what": "Analysis tab, 2025: title 'Germany used N less' (GWh a day)",
+  "shown": 82,
+  "truth": 81.511,
+  "tolerance": 0.5
+ },
+ {
+  "what": "Analysis tab, 2025: 'Bought N a day from neighbours' (GWh a day)",
+  "shown": 55,
+  "truth": 54.792,
+  "tolerance": 0.5
+ },
+ {
+  "what": "Analysis tab, Apr-Sep 2023: first step's tooltip 'Week of 27 Mar 2023', Made (GWh a day)",
+  "shown": 1279,
+  "truth": 1353.076,
+  "tolerance": 0.5
+ }
+]

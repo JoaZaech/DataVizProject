@@ -1,0 +1,28 @@
+/* The price chart's legend sits in its heading; its line keys show the line's weight. */
+.q-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 24px; margin-bottom: 4px; }
+.q-head h2 { margin: 0; }
+.q-head .k-item[data-weight] .k-key { opacity: 1; }
+.q-head .k-item[data-weight="thin"] .k-key { border-top-width: 1px; }
+.q-head .k-item[data-weight="line"] .k-key { border-top-width: 3px; }
+.q-head .k-item .k-key.dash { border-top-width: 2px; border-top-style: dotted; }
+.k-thumb .q-head .k-legend { pointer-events: none; }
+.k-body[data-panel="price"] rect.hit { cursor: pointer; }
+.k-page { min-height: 800px; }
+.k-panel:not(:first-child) h2 { font-size: 13px; margin-bottom: 2px; }
+.k-panel:not(:first-child) h2 .k-unit { font-size: 12px; }
+/* The breakdown: it scrolls on its own if the window is short. */
+.k-body[data-panel="facts"] { overflow: auto; }
+.q-break { display: flex; flex-direction: column; gap: 9px; color: var(--head); font-size: 12px; }
+.q-break .head { display: grid; grid-template-columns: 1fr auto; align-items: center; }
+.q-break h2 { margin: 0; font-size: 17px; }
+.q-break .kind { grid-column: 1; margin: 0; color: var(--muted); }
+.q-break button { grid-area: 1 / 2 / 3 / 3; font: inherit; color: var(--head); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 3px 10px; cursor: pointer; }
+.q-break .price strong { font-size: 30px; font-weight: 600; }
+.q-break .price span { color: var(--muted); margin-left: 3px; }
+.q-break .caption { font-weight: 600; border-bottom: 1px solid var(--grid); padding-bottom: 3px; }
+.q-break .steps svg { display: block; position: static; }
+.q-break .from { border-left: 3px solid; padding-left: 8px; }
+.q-facts { width: 100%; border-collapse: collapse; line-height: 1.3; }
+.q-facts td { padding: 2px 0 2px 8px; text-align: right; white-space: nowrap; }
+.q-facts td:first-child { padding-left: 0; text-align: left; white-space: normal; color: var(--text); }
+.q-facts tr.years td { font-weight: 600; border-bottom: 1px solid var(--grid); }

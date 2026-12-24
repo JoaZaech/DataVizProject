@@ -1,0 +1,27 @@
+{
+  "question": "Q1: How much of Germany's electricity comes from renewables now vs 2021, and in which months did wind + solar produce more than half of our power?",
+  "status": "assumed",
+  "personas": [
+    {"id": "S1", "name": "Lena, editorial journalist on the Bundesnetzagentur web team", "source": "assumed (course scenario; no named real person given)", "primary": true, "need": "\"Verify politicians' claims on renewable share and pick concrete example months for the article\"", "moment": "\"Sitting down to write the \\\"cleaner and more secure?\\\" article; needs each claim backed by a dateable figure she can cite and a chart readers will trust\"; \"At their desk, preparing a web topic article\"; \"works to a publish deadline\"", "viewport": [1440, 800], "knows": "\"Comfortable with energy-market terms (generation mix, wholesale price, imports/exports, nuclear phase-out) and with reading line/area/bar charts; not a data scientist\""}
+  ],
+  "items": [
+    {"id": "I1", "task": "T1a", "kind": "claim", "ask": "What is the main message?", "truth": "Renewables supply a clearly larger share of Germany's electricity now than in 2021 (about 61 % of generation in 2025 vs 43-44 % in 2021), and wind + solar now produce more than half in some months, most of them in 2025", "source": "Q1 real need"},
+    {"id": "I2", "task": "T1a", "kind": "number", "ask": "What percentage of all electricity generated in Germany came from renewables in 2021 (whole year)?", "truth": 43.5, "tolerance": 1, "source": "T1a Testable as"},
+    {"id": "I3", "task": "T1a", "kind": "number", "ask": "What percentage of all electricity generated in Germany came from renewables in 2025 (whole year)?", "truth": 61.1, "tolerance": 1, "source": "T1a Testable as"},
+    {"id": "I8", "task": "T1a", "kind": "set", "ask": "In which months of 2022 was the renewable share of generation lower than in the same month of 2021? List every one as YYYY-MM.", "truth": ["2022-03", "2022-08"], "source": "T1a Testable as (the line between); Q1 real need (verify claims)"},
+    {"id": "I5", "task": "T1b", "kind": "set", "ask": "In which months from 2021 to 2025 did wind and solar together produce more than half of all electricity generated? List every one as YYYY-MM.", "truth": ["2023-07", "2024-04", "2024-09", "2025-05", "2025-06", "2025-08", "2025-09", "2025-10"], "source": "T1b Testable as"},
+    {"id": "I7", "task": "T1b", "kind": "number", "ask": "What percentage of all electricity generated did wind and solar together supply in April 2024?", "truth": 52.1, "tolerance": 1, "source": "Q1 real need; S1 moment (a dateable figure she can cite)"},
+    {"id": "I9", "task": "T1b", "kind": "number", "ask": "What was the highest share of generation that wind and solar together reached in any single month of 2022, in percent?", "truth": 48.8, "tolerance": 1, "source": "Q1 real need (verify claims); S1 moment (a dateable figure she can cite)"},
+    {"id": "I10", "task": "T1b", "kind": "text", "ask": "Of the months in which wind and solar together produced more than half, which one passed half by the smallest margin? Answer as YYYY-MM.", "truth": ["2024-09"], "source": "Q1 real need (pick concrete example months)"}
+  ],
+  "needs": [
+    {"id": "N1", "persona": "S1", "value": "insight", "need": "Without operating the page, she can tell whether the renewable share is higher now than in 2021 and by roughly how much", "source": "\"Verify politicians' claims on renewable share\" (Q1 real need)"},
+    {"id": "N2", "persona": "S1", "value": "time", "need": "Without operating the page, she can pick out which months had wind + solar above half of generation, without comparing each month against 50 % herself", "source": "\"pick concrete example months for the article\" (Q1 real need); \"works to a publish deadline\" (S1)"},
+    {"id": "N3", "persona": "S1", "value": "insight", "need": "After at most one action, she can get the exact month and its wind + solar share as a printed figure she can quote", "source": "\"needs each claim backed by a dateable figure she can cite\" (S1, moment of use)"},
+    {"id": "N4", "persona": "S1", "value": "essence", "need": "The answer is carried by line, area or bar charts and plain figures that she can read without learning a new chart form", "source": "\"with reading line/area/bar charts; not a data scientist\" (S1, knowledge)"},
+    {"id": "N5", "persona": "S1", "value": "essence", "need": "The first view is about the renewable share since 2021 and the months above half, with nothing competing with them that neither claim needs", "source": "\"needs to extract trends, exact dates and concrete example periods to quote\" (S1, context of use)"},
+    {"id": "N6", "persona": "S1", "value": "confidence", "need": "The page says that the shares are measured against total electricity generation, not consumption", "source": "\"renewables ÷ total generation (sum of all gen_*), per period\" (domain definitions, D2)"},
+    {"id": "N7", "persona": "S1", "value": "confidence", "need": "The page says that pumped storage is counted as renewable, unlike SMARD's classification", "source": "\"counting it here is a deliberate deviation to record in the article's methodology\" (domain definitions, D1)"},
+    {"id": "N8", "persona": "S1", "value": "confidence", "need": "The page names SMARD (Bundesnetzagentur) as the source of the figures", "source": "\"a chart readers will trust\" (S1, moment of use); \"SMARD public portal (smard.de) as the source and for method/units\" (domain overview, Resources)"}
+  ]
+}

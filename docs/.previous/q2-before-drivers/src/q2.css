@@ -1,0 +1,10 @@
+/* Each chart's legend sits in its heading; its line keys show the line's weight. */
+.q-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 24px; margin-bottom: 4px; }
+.q-head h2 { margin: 0; }
+.q-head .k-item[data-weight] .k-key { opacity: 1; }
+.q-head .k-item[data-weight="thin"] .k-key { border-top-width: 1px; }
+.q-head .k-item[data-weight="line"] .k-key { border-top-width: 3px; }
+.q-head .k-item[data-weight="bar"] .k-key { border-top-width: 5px; }
+.q-tip { z-index: 8; }
+.k-body g.label[tabindex] { cursor: help; }
+.k-thumb .q-head .k-legend { pointer-events: none; }

@@ -1,0 +1,931 @@
+{
+ "rules": 4,
+ "gestures": [
+  {
+   "id": "G1",
+   "name": "switch interval to Month"
+  },
+  {
+   "id": "G2",
+   "name": "click the Renewables row to chart it"
+  },
+  {
+   "id": "G3",
+   "name": "hide Coal with the legend"
+  },
+  {
+   "id": "G4",
+   "name": "hover a column to compare the same time in both years"
+  },
+  {
+   "id": "G5",
+   "name": "hover the before/after line chart"
+  },
+  {
+   "id": "G6",
+   "name": "click the France row (after scrolling down) to chart it"
+  },
+  {
+   "id": "G7",
+   "name": "click a renewables column segment to chart it"
+  }
+ ],
+ "checks": [
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "only names and values, no sentences",
+   "ok": false,
+   "detail": "1: \"Supply before and after the nuclear exit\""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "fits a 1024 px window",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 switch interval to Month",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 switch interval to Month",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 switch interval to Month",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 switch interval to Month",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 switch interval to Month",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 switch interval to Month",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 switch interval to Month",
+   "check": "feedback within 1000 ms",
+   "ok": true,
+   "detail": "8 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 switch interval to Month",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 switch interval to Month",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 switch interval to Month",
+   "check": "target is at least 24 px",
+   "ok": true,
+   "detail": "61x28 px"
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 switch interval to Month",
+   "check": "reachable by keyboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G1 switch interval to Month",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "361 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G1 switch interval to Month",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 17 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G1 switch interval to Month",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "feedback within 1000 ms",
+   "ok": true,
+   "detail": "8 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "target is at least 24 px",
+   "ok": true,
+   "detail": "648x30 px"
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "reachable by keyboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "365 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 17 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G2 click the Renewables row to chart it",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 hide Coal with the legend",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 hide Coal with the legend",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 hide Coal with the legend",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 hide Coal with the legend",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 hide Coal with the legend",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 hide Coal with the legend",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 hide Coal with the legend",
+   "check": "feedback within 1000 ms",
+   "ok": true,
+   "detail": "9 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 hide Coal with the legend",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 hide Coal with the legend",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 hide Coal with the legend",
+   "check": "target is at least 24 px",
+   "ok": true,
+   "detail": "63x24 px"
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 hide Coal with the legend",
+   "check": "reachable by keyboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G3 hide Coal with the legend",
+   "check": "marks travel instead of jumping",
+   "ok": true,
+   "detail": "463 marks changed place or shape, 463 of them in visible steps"
+  },
+  {
+   "part": "Motion",
+   "where": "G3 hide Coal with the legend",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "364 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G3 hide Coal with the legend",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 18 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G3 hide Coal with the legend",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 hover a column to compare the same time in both years",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 hover a column to compare the same time in both years",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 hover a column to compare the same time in both years",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 hover a column to compare the same time in both years",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 hover a column to compare the same time in both years",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 hover a column to compare the same time in both years",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 hover a column to compare the same time in both years",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "1 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 hover a column to compare the same time in both years",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 hover a column to compare the same time in both years",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 hover the before/after line chart",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 hover the before/after line chart",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 hover the before/after line chart",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 hover the before/after line chart",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 hover the before/after line chart",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 hover the before/after line chart",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 hover the before/after line chart",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "1 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 hover the before/after line chart",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 hover the before/after line chart",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "feedback within 1000 ms",
+   "ok": true,
+   "detail": "7 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "target is at least 24 px",
+   "ok": false,
+   "detail": "648x20 px"
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "reachable by keyboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "364 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 18 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G6 click the France row (after scrolling down) to chart it",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "feedback within 1000 ms",
+   "ok": true,
+   "detail": "8 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "target is at least 24 px",
+   "ok": true,
+   "detail": "629x120 px"
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "reachable by keyboard",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "377 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 17 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G7 click a renewables column segment to chart it",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "strings": [
+  "Supply before and after the nuclear exit",
+  "GWh/day, mean per day",
+  "Interval",
+  "Month",
+  "Week",
+  "Day",
+  "Net imports",
+  "Renewables",
+  "Other conventional",
+  "Gas",
+  "Coal",
+  "Nuclear",
+  "Supply over time",
+  "−500",
+  "0",
+  "500",
+  "1,000",
+  "1,500",
+  "2,000",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec",
+  "Jan",
+  "Feb",
+  "Mar",
+  "Before: 16 Apr 2022 – 15 Apr 2023",
+  "After: 16 Apr 2023 – 15 Apr 2024",
+  "What changed, by source",
+  "Before",
+  "After",
+  "Change",
+  "81.0",
+  "0.0",
+  "−81.0",
+  "−59.6",
+  "51.4",
+  "+111.0",
+  "653.9",
+  "739.6",
+  "+85.7",
+  "Wind onshore",
+  "268.5",
+  "335.8",
+  "+67.3",
+  "Hydro",
+  "35.9",
+  "45.4",
+  "+9.6",
+  "Solar",
+  "148.5",
+  "157.5",
+  "+8.9",
+  "Wind offshore",
+  "65.2",
+  "70.0",
+  "+4.7",
+  "Other renewable",
+  "3.3",
+  "3.2",
+  "−0.2",
+  "Pumped storage",
+  "28.9",
+  "27.2",
+  "−1.7",
+  "Biomass",
+  "103.6",
+  "100.6",
+  "−2.9",
+  "116.3",
+  "149.6",
+  "+33.3",
+  "34.5",
+  "44.8",
+  "+10.3",
+  "441.5",
+  "284.8",
+  "−156.7",
+  "Hard coal",
+  "163.1",
+  "87.4",
+  "−75.7",
+  "Lignite",
+  "278.4",
+  "197.4",
+  "Demand (grid load)",
+  "1,281.9",
+  "1,262.7",
+  "−19.2",
+  "Net imports: before and after",
+  "−300",
+  "−200",
+  "−100",
+  "100",
+  "200",
+  "300",
+  "Net imports, by country",
+  "France",
+  "−14.7",
+  "43.2",
+  "+58.0",
+  "Switzerland",
+  "−36.0",
+  "−1.0",
+  "+35.0",
+  "Austria",
+  "−22.3",
+  "−4.1",
+  "+18.1",
+  "Belgium",
+  "−3.0",
+  "+6.3",
+  "Norway",
+  "10.7",
+  "12.5",
+  "+1.8",
+  "Poland",
+  "−22.1",
+  "−21.6",
+  "+0.6",
+  "Luxembourg",
+  "−7.8",
+  "−7.4",
+  "+0.4",
+  "Czech Republic",
+  "1.0",
+  "0.3",
+  "−0.7",
+  "Sweden",
+  "8.1",
+  "6.9",
+  "−1.1",
+  "Netherlands",
+  "8.0",
+  "5.6",
+  "−2.5",
+  "Denmark",
+  "18.4",
+  "13.6",
+  "−4.9",
+  "Source: SMARD"
+ ],
+ "leads": [
+  "start: 11 line(s) in rgb(227, 221, 216) have 1.3:1 contrast; below 3:1 only gridlines and context should be",
+  "G5 hover the before/after line chart: 1 line(s) in rgb(207, 200, 194) have 1.7:1 contrast; below 3:1 only gridlines and context should be"
+ ],
+ "page_errors": [],
+ "raw": {
+  "G1": {
+   "mutated": true,
+   "lag": 8,
+   "near": 105,
+   "motion": {
+    "moved": 162,
+    "animated": 160,
+    "gone": 470,
+    "born": 0,
+    "ms": 361,
+    "gap": 17
+   }
+  },
+  "G2": {
+   "mutated": true,
+   "lag": 8,
+   "near": 0,
+   "motion": {
+    "moved": 4,
+    "animated": 4,
+    "gone": 5,
+    "born": 5,
+    "ms": 365,
+    "gap": 17
+   }
+  },
+  "G3": {
+   "mutated": true,
+   "lag": 9,
+   "near": 0,
+   "motion": {
+    "moved": 463,
+    "animated": 463,
+    "gone": 105,
+    "born": 0,
+    "ms": 364,
+    "gap": 18
+   }
+  },
+  "G4": {
+   "mutated": true,
+   "lag": 1,
+   "near": 28,
+   "motion": null
+  },
+  "G5": {
+   "mutated": true,
+   "lag": 1,
+   "near": 28,
+   "motion": null
+  },
+  "G6": {
+   "mutated": true,
+   "lag": 7,
+   "near": 0,
+   "motion": {
+    "moved": 4,
+    "animated": 4,
+    "gone": 4,
+    "born": 2,
+    "ms": 364,
+    "gap": 18
+   }
+  },
+  "G7": {
+   "mutated": true,
+   "lag": 8,
+   "near": 13,
+   "motion": {
+    "moved": 4,
+    "animated": 4,
+    "gone": 5,
+    "born": 5,
+    "ms": 377,
+    "gap": 17
+   }
+  }
+ }
+}

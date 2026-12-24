@@ -1,0 +1,958 @@
+{
+ "rules": 4,
+ "gestures": [
+  {
+   "id": "G1",
+   "name": "move the cursor to read a month"
+  },
+  {
+   "id": "G2",
+   "name": "drag the 50 % limit to 60 %"
+  },
+  {
+   "id": "G3",
+   "name": "drag across the chart to zoom into 2022"
+  },
+  {
+   "id": "G4",
+   "name": "zoom in with the + button"
+  },
+  {
+   "id": "G5",
+   "name": "narrow the navigator window, then slide it"
+  },
+  {
+   "id": "G6",
+   "name": "drag on the share axis to rescale it"
+  },
+  {
+   "id": "G7",
+   "name": "switch Solar off in the legend"
+  },
+  {
+   "id": "G8",
+   "name": "move the cursor on the generation plot (linked cursor)"
+  },
+  {
+   "id": "G9",
+   "name": "drag across the generation plot to zoom into 2024 (linked zoom)"
+  }
+ ],
+ "checks": [
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "no labels overlap",
+   "ok": false,
+   "detail": "1: \"50 %\" / \"↕ 50 %\""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "text stands out from its background",
+   "ok": false,
+   "detail": "3: \"50 %\" 3:1; \"−\" 2.1:1; \"Reset zoom\" 2.1:1"
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "fits a 1024 px window",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 move the cursor to read a month",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 move the cursor to read a month",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 move the cursor to read a month",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 move the cursor to read a month",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 move the cursor to read a month",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 move the cursor to read a month",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 move the cursor to read a month",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "1 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 move the cursor to read a month",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 move the cursor to read a month",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 drag the 50 % limit to 60 %",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 drag the 50 % limit to 60 %",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 drag the 50 % limit to 60 %",
+   "check": "no labels overlap",
+   "ok": false,
+   "detail": "1: \"60 %\" / \"↕ 60 %\""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 drag the 50 % limit to 60 %",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 drag the 50 % limit to 60 %",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 drag the 50 % limit to 60 %",
+   "check": "text stands out from its background",
+   "ok": false,
+   "detail": "1: \"60 %\" 3.9:1"
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 drag the 50 % limit to 60 %",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "12 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 drag the 50 % limit to 60 %",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 drag the 50 % limit to 60 %",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G2 drag the 50 % limit to 60 %",
+   "check": "marks travel instead of jumping",
+   "ok": true,
+   "detail": "4 marks changed place or shape, 4 of them in visible steps"
+  },
+  {
+   "part": "Motion",
+   "where": "G2 drag the 50 % limit to 60 %",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "362 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G2 drag the 50 % limit to 60 %",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 17 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G2 drag the 50 % limit to 60 %",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 drag across the chart to zoom into 2022",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 drag across the chart to zoom into 2022",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 drag across the chart to zoom into 2022",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 drag across the chart to zoom into 2022",
+   "check": "no label is cut off",
+   "ok": false,
+   "detail": "1: \"2023\" by 6 px"
+  },
+  {
+   "part": "Layout",
+   "where": "G3 drag across the chart to zoom into 2022",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 drag across the chart to zoom into 2022",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 drag across the chart to zoom into 2022",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "2 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 drag across the chart to zoom into 2022",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 drag across the chart to zoom into 2022",
+   "check": "can be undone",
+   "ok": false,
+   "detail": "click 1044,123, hover 1075,300 leaves 2 differences, see G3-undone.png"
+  },
+  {
+   "part": "Motion",
+   "where": "G3 drag across the chart to zoom into 2022",
+   "check": "marks travel instead of jumping",
+   "ok": false,
+   "detail": "18 marks changed place or shape, 0 of them in visible steps; 11 were deleted and redrawn"
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 zoom in with the + button",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 zoom in with the + button",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 zoom in with the + button",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 zoom in with the + button",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 zoom in with the + button",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 zoom in with the + button",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 zoom in with the + button",
+   "check": "feedback within 1000 ms",
+   "ok": true,
+   "detail": "3 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 zoom in with the + button",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 zoom in with the + button",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 zoom in with the + button",
+   "check": "target is at least 24 px",
+   "ok": true,
+   "detail": "29x25 px"
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 zoom in with the + button",
+   "check": "reachable by keyboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G4 zoom in with the + button",
+   "check": "marks travel instead of jumping",
+   "ok": false,
+   "detail": "14 marks changed place or shape, 0 of them in visible steps; 4 were deleted and redrawn"
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 narrow the navigator window, then slide it",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 narrow the navigator window, then slide it",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 narrow the navigator window, then slide it",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 narrow the navigator window, then slide it",
+   "check": "no label is cut off",
+   "ok": false,
+   "detail": "1: \"2024\" by 5 px"
+  },
+  {
+   "part": "Layout",
+   "where": "G5 narrow the navigator window, then slide it",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 narrow the navigator window, then slide it",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 narrow the navigator window, then slide it",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "2 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 narrow the navigator window, then slide it",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 narrow the navigator window, then slide it",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G5 narrow the navigator window, then slide it",
+   "check": "marks travel instead of jumping",
+   "ok": false,
+   "detail": "0 marks changed place or shape, 0 of them in visible steps; 4 were deleted and redrawn"
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 drag on the share axis to rescale it",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 drag on the share axis to rescale it",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 drag on the share axis to rescale it",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 drag on the share axis to rescale it",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 drag on the share axis to rescale it",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 drag on the share axis to rescale it",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 drag on the share axis to rescale it",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "8 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 drag on the share axis to rescale it",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 drag on the share axis to rescale it",
+   "check": "can be undone",
+   "ok": false,
+   "detail": "click 1044,123, hover 1075,300 leaves 8 differences, see G6-undone.png"
+  },
+  {
+   "part": "Motion",
+   "where": "G6 drag on the share axis to rescale it",
+   "check": "marks travel instead of jumping",
+   "ok": true,
+   "detail": "10 marks changed place or shape, 9 of them in visible steps; 8 were deleted and redrawn"
+  },
+  {
+   "part": "Motion",
+   "where": "G6 drag on the share axis to rescale it",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "361 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G6 drag on the share axis to rescale it",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 17 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G6 drag on the share axis to rescale it",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 switch Solar off in the legend",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 switch Solar off in the legend",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 switch Solar off in the legend",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 switch Solar off in the legend",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 switch Solar off in the legend",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 switch Solar off in the legend",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 switch Solar off in the legend",
+   "check": "feedback within 1000 ms",
+   "ok": true,
+   "detail": "4 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 switch Solar off in the legend",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 switch Solar off in the legend",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 switch Solar off in the legend",
+   "check": "target is at least 24 px",
+   "ok": true,
+   "detail": "67x24 px"
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 switch Solar off in the legend",
+   "check": "reachable by keyboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G7 switch Solar off in the legend",
+   "check": "marks travel instead of jumping",
+   "ok": false,
+   "detail": "2 marks changed place or shape, 2 of them in visible steps; 4 were deleted and redrawn"
+  },
+  {
+   "part": "Motion",
+   "where": "G7 switch Solar off in the legend",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "366 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G7 switch Solar off in the legend",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 17 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G7 switch Solar off in the legend",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G8 move the cursor on the generation plot (linked cursor)",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G8 move the cursor on the generation plot (linked cursor)",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G8 move the cursor on the generation plot (linked cursor)",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G8 move the cursor on the generation plot (linked cursor)",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G8 move the cursor on the generation plot (linked cursor)",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G8 move the cursor on the generation plot (linked cursor)",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G8 move the cursor on the generation plot (linked cursor)",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "1 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G8 move the cursor on the generation plot (linked cursor)",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G8 move the cursor on the generation plot (linked cursor)",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G9 drag across the generation plot to zoom into 2024 (linked zoom)",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G9 drag across the generation plot to zoom into 2024 (linked zoom)",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G9 drag across the generation plot to zoom into 2024 (linked zoom)",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G9 drag across the generation plot to zoom into 2024 (linked zoom)",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G9 drag across the generation plot to zoom into 2024 (linked zoom)",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G9 drag across the generation plot to zoom into 2024 (linked zoom)",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G9 drag across the generation plot to zoom into 2024 (linked zoom)",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "2 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G9 drag across the generation plot to zoom into 2024 (linked zoom)",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G9 drag across the generation plot to zoom into 2024 (linked zoom)",
+   "check": "can be undone",
+   "ok": false,
+   "detail": "click 1044,123, hover 1075,300 leaves 2 differences, see G9-undone.png"
+  },
+  {
+   "part": "Motion",
+   "where": "G9 drag across the generation plot to zoom into 2024 (linked zoom)",
+   "check": "marks travel instead of jumping",
+   "ok": false,
+   "detail": "17 marks changed place or shape, 0 of them in visible steps; 11 were deleted and redrawn"
+  }
+ ],
+ "strings": [
+  "Renewable electricity in Germany",
+  "% of generation",
+  "Renewables",
+  "Renewables, 12-month mean",
+  "Conventional, 12-month mean",
+  "Wind",
+  "Solar",
+  "Other renewable",
+  "Conventional",
+  "0 TWh",
+  "10 TWh",
+  "20 TWh",
+  "20 %",
+  "30 %",
+  "40 %",
+  "50 %",
+  "60 %",
+  "70 %",
+  "80 %",
+  "90 %",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "↕ 50 %",
+  "−",
+  "+",
+  "Reset zoom",
+  "Dec 2025",
+  "39.4 TWh",
+  "22.4 TWh",
+  "56.9 %",
+  "17.0 TWh",
+  "43.1 %",
+  "Renewables by source",
+  "15.9 TWh",
+  "40.3 %",
+  "1.51 TWh",
+  "3.8 %",
+  "5.02 TWh",
+  "12.7 %",
+  "12-month mean to Dec 2025",
+  "61.6 %",
+  "38.4 %",
+  "Months over 50 %",
+  "39",
+  "Wind + solar",
+  "8",
+  "Source: SMARD"
+ ],
+ "leads": [
+  "start: 18 line(s) in rgb(227, 221, 216) have 1.3:1 contrast; below 3:1 only gridlines and context should be",
+  "start: 1 line(s) in rgb(93, 174, 139) have 2.7:1 contrast; below 3:1 only gridlines and context should be",
+  "start: 2 line(s) in rgb(207, 200, 194) have 1.7:1 contrast; below 3:1 only gridlines and context should be",
+  "start: 1 line(s) in rgb(51, 51, 51) have 2.8:1 contrast; below 3:1 only gridlines and context should be",
+  "G1 move the cursor to read a month: the nearest text that changes is 817 px from the pointer",
+  "G8 move the cursor on the generation plot (linked cursor): the nearest text that changes is 642 px from the pointer"
+ ],
+ "page_errors": [],
+ "raw": {
+  "G1": {
+   "mutated": true,
+   "lag": 1,
+   "near": 817,
+   "motion": null
+  },
+  "G2": {
+   "mutated": true,
+   "lag": 12,
+   "near": 0,
+   "motion": {
+    "moved": 4,
+    "animated": 4,
+    "gone": 0,
+    "born": 0,
+    "ms": 362,
+    "gap": 17
+   }
+  },
+  "G3": {
+   "mutated": true,
+   "lag": 2,
+   "near": 0,
+   "motion": {
+    "moved": 18,
+    "animated": 0,
+    "gone": 12,
+    "born": 11,
+    "ms": 2,
+    "gap": 0
+   }
+  },
+  "G4": {
+   "mutated": true,
+   "lag": 3,
+   "near": 0,
+   "motion": {
+    "moved": 14,
+    "animated": 0,
+    "gone": 8,
+    "born": 4,
+    "ms": 3,
+    "gap": 0
+   }
+  },
+  "G5": {
+   "mutated": true,
+   "lag": 2,
+   "near": 25,
+   "motion": {
+    "moved": 0,
+    "animated": 0,
+    "gone": 4,
+    "born": 4,
+    "ms": 1,
+    "gap": 0
+   }
+  },
+  "G6": {
+   "mutated": true,
+   "lag": 8,
+   "near": 0,
+   "motion": {
+    "moved": 10,
+    "animated": 9,
+    "gone": 9,
+    "born": 8,
+    "ms": 361,
+    "gap": 17
+   }
+  },
+  "G7": {
+   "mutated": true,
+   "lag": 4,
+   "near": 0,
+   "motion": {
+    "moved": 2,
+    "animated": 2,
+    "gone": 6,
+    "born": 4,
+    "ms": 366,
+    "gap": 17
+   }
+  },
+  "G8": {
+   "mutated": true,
+   "lag": 1,
+   "near": 642,
+   "motion": null
+  },
+  "G9": {
+   "mutated": true,
+   "lag": 2,
+   "near": 0,
+   "motion": {
+    "moved": 17,
+    "animated": 0,
+    "gone": 13,
+    "born": 11,
+    "ms": 2,
+    "gap": 0
+   }
+  }
+ }
+}

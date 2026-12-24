@@ -1,0 +1,171 @@
+{
+  "question": "Q5: On days with almost no wind and sun, how expensive did power get and how much came from conventional plants or imports — and are we handling these days better in 2025 than 2021?",
+  "status": "assumed",
+  "personas": [
+    {
+      "id": "S1",
+      "name": "Lena, editorial journalist on the Bundesnetzagentur web team",
+      "source": "\"assumed (course scenario; no named real person given)\"",
+      "primary": true,
+      "need": "\"Find the worst Dunkelflaute episodes as concrete cases and judge whether supply security on such days improved\"",
+      "moment": "\"Sitting down to write the \\\"cleaner and more secure?\\\" article\"; \"works to a publish deadline\"",
+      "viewport": [
+        1440,
+        800
+      ],
+      "knows": "\"Comfortable with energy-market terms (generation mix, wholesale price, imports/exports, nuclear phase-out) and with reading line/area/bar charts; not a data scientist\""
+    }
+  ],
+  "items": [
+    {
+      "id": "I1",
+      "task": "T5b",
+      "kind": "claim",
+      "ask": "What is the main message?",
+      "truth": "Germany did not clearly handle low-wind-low-sun days better in 2025 than in 2021: power on those days was no cheaper (about the same or somewhat dearer), and although conventional generation fell, net imports rose by nearly as much.",
+      "source": "Q5 real need; T5b; task-abstraction D2"
+    },
+    {
+      "id": "I2",
+      "task": "T5a",
+      "kind": "text",
+      "ask": "On which single low-wind-low-sun day in 2021-2025 was the day-ahead price highest? (YYYY-MM-DD)",
+      "truth": [
+        "2022-08-19"
+      ],
+      "source": "T5a Testable as"
+    },
+    {
+      "id": "I3",
+      "task": "T5a",
+      "kind": "number",
+      "ask": "What was the German day-ahead price on the most expensive low-wind-low-sun day of 2021-2025, in EUR/MWh?",
+      "truth": 515.1,
+      "tolerance": 5,
+      "source": "Q5; T5a"
+    },
+    {
+      "id": "I4",
+      "task": "T5a",
+      "kind": "number",
+      "ask": "On that most expensive low-wind-low-sun day, how much did conventional plants generate, in GWh?",
+      "truth": 693.2,
+      "tolerance": 25,
+      "source": "Q5; T5a"
+    },
+    {
+      "id": "I5",
+      "task": "T5a",
+      "kind": "number",
+      "ask": "On that most expensive low-wind-low-sun day, what were Germany's net imports, in GWh (negative = net export)?",
+      "truth": 119.8,
+      "tolerance": 25,
+      "source": "Q5; T5a"
+    },
+    {
+      "id": "I6",
+      "task": "T5a",
+      "kind": "set",
+      "ask": "What were the first and last day of the longest unbroken run of low-wind-low-sun days in 2021-2025? (two dates, each YYYY-MM-DD)",
+      "truth": [
+        "2022-12-08",
+        "2022-12-17"
+      ],
+      "source": "Q5 real need (worst episodes); T5a"
+    },
+    {
+      "id": "I7",
+      "task": "T5b",
+      "kind": "number",
+      "ask": "What was the average (mean) day-ahead price on low-wind-low-sun days in 2021, in EUR/MWh?",
+      "truth": 137.55,
+      "tolerance": 3,
+      "source": "T5b Testable as; D2"
+    },
+    {
+      "id": "I8",
+      "task": "T5b",
+      "kind": "number",
+      "ask": "What was the average (mean) day-ahead price on low-wind-low-sun days in 2025, in EUR/MWh?",
+      "truth": 143.22,
+      "tolerance": 3,
+      "source": "T5b Testable as; D2"
+    },
+    {
+      "id": "I9",
+      "task": "T5b",
+      "kind": "number",
+      "ask": "By how much did average daily conventional generation on low-wind-low-sun days change from 2021 to 2025, in GWh? (negative = fell)",
+      "truth": -216.0,
+      "tolerance": 25,
+      "source": "T5b Testable as; D2"
+    },
+    {
+      "id": "I10",
+      "task": "T5b",
+      "kind": "number",
+      "ask": "By how much did average daily net imports on low-wind-low-sun days change from 2021 to 2025, in GWh? (negative = fell)",
+      "truth": 190.0,
+      "tolerance": 25,
+      "source": "T5b Testable as; D2"
+    }
+  ],
+  "needs": [
+    {
+      "id": "N1",
+      "persona": "S1",
+      "value": "insight",
+      "need": "Without operating the page, she can tell whether such days were handled better in 2025 than in 2021",
+      "source": "\"judge whether supply security on such days improved\" (Q5 real need)"
+    },
+    {
+      "id": "N2",
+      "persona": "S1",
+      "value": "essence",
+      "need": "Price, conventional generation and net imports on such days can be compared between 2021 and 2025 in one view, after at most one click",
+      "source": "\"judge whether supply (price, conventional+imports needed) on such days improved from 2021 to 2025\" (T5)"
+    },
+    {
+      "id": "N3",
+      "persona": "S1",
+      "value": "essence",
+      "need": "The worst episodes are picked out as concrete dated cases, without her having to hunt through all days, after at most one click",
+      "source": "\"Find the worst Dunkelflaute episodes as concrete cases\" (Q5 real need)"
+    },
+    {
+      "id": "N4",
+      "persona": "S1",
+      "value": "time",
+      "need": "The date and price of a worst example she could quote are readable without operating the page",
+      "source": "\"works to a publish deadline\" (S1, day-to-day work)"
+    },
+    {
+      "id": "N5",
+      "persona": "S1",
+      "value": "confidence",
+      "need": "Each figure she would cite carries its date or year and its unit, after at most one click",
+      "source": "\"needs each claim backed by a dateable figure she can cite\" (S1, goal and decision)"
+    },
+    {
+      "id": "N6",
+      "persona": "S1",
+      "value": "confidence",
+      "need": "The page states what counts as a low-wind-low-sun day (wind + solar against grid load, and the cutoff), after at most one click",
+      "source": "\"must settle these with transparent evidence before publishing\" (domain problem)"
+    },
+    {
+      "id": "N7",
+      "persona": "S1",
+      "value": "confidence",
+      "need": "She can see how many days each year's comparison rests on, after at most one click",
+      "source": "\"fact-check public claims before publishing\" (S1, context of use)"
+    },
+    {
+      "id": "N8",
+      "persona": "S1",
+      "value": "essence",
+      "need": "The page can be read without statistics knowledge: no unexplained statistical terms or notation",
+      "source": "\"not a data scientist\" (S1, knowledge)"
+    }
+  ]
+}

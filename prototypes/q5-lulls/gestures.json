@@ -1,0 +1,9 @@
+{
+  "viewport": [1000, 620],
+  "gestures": [
+    {"id": "G1", "name": "point at a day", "keeps_items": true, "do": ["hover 212,142"], "undo": ["hover 900,20"]},
+    {"id": "G2", "name": "point at an episode row", "keeps_items": true, "do": ["hover 600,214"], "undo": ["hover 900,20"]},
+    {"id": "G3", "name": "keep an episode", "keeps_items": true, "do": ["click 600,179"], "undo": ["click 600,179", "hover 900,20"]},
+    {"id": "G4", "name": "point at the title", "keeps_items": true, "do": ["hover 90,33"], "undo": ["hover 900,20"]}
+  ]
+}

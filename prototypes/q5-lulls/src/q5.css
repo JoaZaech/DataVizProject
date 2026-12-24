@@ -1,0 +1,110 @@
+/* What Q5 adds to the kit: its marks, its tables and the definition controls. */
+.define { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px 20px; }
+.define[hidden], .threshold[hidden] { display: none; }
+/* A slider with a picture of all days on it: the dark part is what the threshold counts. */
+.threshold { width: 270px; font-size: 12px; line-height: 1.3; }
+.threshold p { margin: 0; }
+.threshold .now { display: flex; align-items: baseline; gap: 8px; padding: 0 8px; color: var(--head); }
+.threshold .now strong { font-size: 15px; }
+.threshold .days { color: var(--muted); white-space: nowrap; }
+.threshold svg:not(.seasons) { display: block; width: calc(100% - 16px); height: 30px; margin: 2px 8px 0; } /* the thumb travels 8px inside each end */
+.threshold rect { fill: #c9c3bd; }
+.threshold[data-of="wind"] { --accent: #3F7FB5; }
+.threshold[data-of="sun"] { --accent: #946A00; }
+.threshold rect.in { fill: var(--accent); }
+.threshold input[type="range"] { display: block; width: 100%; margin: 0; accent-color: var(--accent); }
+.threshold input:focus-visible { outline: 2px solid var(--strong); outline-offset: 2px; }
+.threshold .seasons { display: block; }
+.threshold .seasons line { stroke: var(--muted); stroke-width: 1.5; }
+.threshold .seasons text { font-size: 11px; fill: var(--muted); }
+
+.k-body circle.echo { r: 5px; fill: var(--strong) !important; opacity: 1 !important; }
+.k-body rect.day.echo { stroke: var(--strong); stroke-width: 2; }
+.k-body rect.sel { fill: none; stroke: var(--strong); stroke-width: 1.5; pointer-events: none; }
+.k-body line.cursor { stroke: var(--strong); stroke-width: 1; pointer-events: none; }
+.k-body path.part, .k-body path.load { pointer-events: none; }
+
+.scroll { position: absolute; inset: 0; overflow: auto; }
+table.months, table.card { width: 100%; border-collapse: collapse; color: var(--head); }
+.months th, .card th { font-weight: 400; text-align: left; }
+.months thead th, .card thead th { position: sticky; top: 0; z-index: 1; background: var(--surface); color: var(--muted); border-bottom: 1px solid var(--line); vertical-align: bottom; }
+i:is(.card i, .legend i) { display: inline-block; width: 9px; height: 9px; margin-right: 5px; border-radius: 2px; }
+.months th button { font: inherit; color: inherit; background: none; border: 0; border-radius: 4px; cursor: pointer; }
+.months th button:focus-visible { outline: 2px solid var(--strong); }
+
+.gapbars { display: flex; flex-direction: column; gap: 4px; }
+.gapbars .legend { position: static; margin-bottom: 6px; }
+.gapbars .row { display: grid; grid-template-columns: 62px minmax(0, 1fr) 40px; align-items: center; gap: 8px; flex: 1; min-height: 34px; max-height: 58px; padding: 0 4px; font: inherit; color: var(--head); text-align: left; background: none; border: 0; border-radius: 6px; }
+.gapbars button.row { cursor: pointer; }
+.gapbars button.row:hover, .gapbars button.row[aria-pressed="true"] { background: var(--band); }
+.gapbars button.row:focus-visible { outline: 2px solid var(--strong); outline-offset: -2px; }
+.gapbars .headrow { flex: none; min-height: 0; font-size: 12px; color: var(--muted); }
+.gapbars .headrow > :last-child, .gapbars .price { text-align: right; }
+.gapbars .sides { position: relative; height: 16px; }
+.gapbars .sides span { position: absolute; padding: 0 5px; white-space: nowrap; }
+.gapbars .name small { display: block; font-size: 11px; color: var(--muted); }
+.gapbars .track { position: relative; height: 60%; }
+.gapbars .track i { position: absolute; top: 0; bottom: 0; display: grid; place-items: center; overflow: hidden; font-size: 11px; font-style: normal; color: var(--head); box-shadow: inset -1px 0 0 var(--surface); }
+.gapbars .track i.dark { color: #fff; }
+.gapbars .track b { position: absolute; top: -4px; bottom: -4px; width: 1.5px; background: var(--strong); }
+
+.months th button { padding: 2px 0; }
+.months :is(th, td) + :is(th, td) { padding-left: 8px; text-align: right; }
+.months td { padding-block: 4px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+.months tbody tr { cursor: pointer; }
+.months tbody tr:hover { background: var(--band); }
+.months tbody tr:focus-visible { outline: 2px solid var(--strong); outline-offset: -2px; }
+
+.card :is(th, td) + :is(th, td), .card thead th + th { padding-left: 6px; text-align: right; }
+.card td { padding-block: 2px; white-space: nowrap; }
+.card tr.sum > * { border-top: 1px solid var(--line); font-weight: 600; }
+.head { display: flex; justify-content: space-between; align-items: baseline; margin: 0; font-size: 15px; color: var(--head); }
+.head span { font-size: 12px; color: var(--muted); }
+.foot { color: var(--muted); font-size: 12px; }
+.legend { position: absolute; top: 0; left: 48px; right: 0; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 12px; }
+.legend i.demand { height: 0; width: 14px; border-top: 2.5px solid var(--head); border-radius: 0; vertical-align: middle; }
+.legend i.lowkey { width: 14px; height: 5px; border-radius: 0; background: var(--head); }
+
+/* The readout under the bars: one year in figures, energy and price in columns of their own. */
+.gapbars .detail { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 36px; margin-top: 8px; padding: 8px 4px 0; border-top: 1px solid var(--line); }
+.detail p { grid-column: 1 / -1; margin: 0 0 4px; color: var(--head); }
+.detail dl { display: grid; grid-template-columns: 1fr auto; align-content: start; gap: 1px 10px; margin: 0; }
+.detail dt.title { grid-column: 1 / -1; color: var(--muted); font-size: 12px; border-bottom: 1px solid var(--grid); }
+.detail dt, .detail dd { margin: 0; color: var(--head); }
+.detail dd { text-align: right; }
+.detail i { display: inline-block; width: 9px; height: 9px; margin-right: 5px; border-radius: 2px; }
+.gapbars .foot { margin: 6px 0 0; }
+
+/* A short window: tighter rows and a lower calendar, so the readout stays in view. */
+@media (max-height: 760px) and (min-width: 801px) {
+  .k-page .k-stage { --rows: minmax(0, 1fr) 150px !important; }
+  .gapbars { gap: 1px; }
+  .gapbars .row { min-height: 22px; }
+  .gapbars .name small, .gapbars .foot { display: none; }
+  .gapbars .legend { margin: 0; }
+  .detail { font-size: 12px; line-height: 1.25; }
+  .gapbars .detail { margin-top: 2px; padding-top: 4px; }
+}
+
+/* No black blocks: the rule's buttons and the sliders take colour. */
+.define .k-options input:checked + span { background: #2F6690; }
+.gapbars .track b { background: var(--muted); }
+
+h2 .tabs { display: inline-flex; gap: 2px; margin-right: 4px; vertical-align: middle; }
+.tabs[hidden] { display: none; }
+.tabs button, .links .years button { font: inherit; font-weight: 400; color: var(--text); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 3px 10px; cursor: pointer; }
+.tabs button[aria-pressed="true"], .links .years button[aria-pressed="true"] { color: #fff; background: #2F6690; border-color: #2F6690; }
+:is(.tabs, .links .years) button:focus-visible { outline: 2px solid var(--strong); outline-offset: 1px; }
+h2 .ramp { margin-left: 16px; font-size: 12px; font-weight: 400; color: var(--muted); }
+h2 .ramp i { display: inline-block; width: 90px; height: 8px; margin: 0 6px; border-radius: 2px; }
+.legend i.lowkey { background: linear-gradient(90deg, #F0A830, #CC4B1C, #6E0F2E); }
+
+.links { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 8px; }
+.links .years { display: flex; flex-wrap: wrap; gap: 4px; font-size: 12px; }
+.matrix { flex: 1; min-height: 0; display: grid; grid-template-columns: 88px repeat(6, minmax(0, 110px)); grid-template-rows: repeat(6, minmax(0, 1fr)) auto; gap: 3px; justify-content: center; }
+.matrix .name { align-self: center; justify-self: end; padding-right: 6px; color: var(--head); }
+.matrix .col { text-align: center; color: var(--head); }
+.matrix .cell { min-height: 0; display: grid; place-items: center; color: var(--head); border-radius: 4px; }
+.matrix .cell.deep { color: #fff; }
+.links .foot { margin: 0; text-align: center; }
+.links .foot i { display: inline-block; width: 10px; height: 10px; margin: 0 4px 0 10px; border-radius: 2px; }

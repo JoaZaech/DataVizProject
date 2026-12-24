@@ -1,0 +1,23 @@
+{
+  "viewport": [1440, 800],
+  "gestures": [
+    {"id": "G1", "name": "move the cursor to read a month", "keeps_items": false,
+     "do": ["hover 324,300"], "undo": ["hover 1075,300"]},
+    {"id": "G2", "name": "drag the 50 % limit to 60 %", "keeps_items": true,
+     "do": ["drag 76,367 76,311"], "undo": ["drag 76,311 76,367"]},
+    {"id": "G3", "name": "drag across the chart to zoom into 2022", "keeps_items": true,
+     "do": ["drag 301,300 496,300"], "undo": ["click 1044,123", "hover 1075,300"]},
+    {"id": "G4", "name": "zoom in with the + button", "keeps_items": true,
+     "do": ["click 981,123"], "undo": ["click 1044,123", "hover 1075,300"]},
+    {"id": "G5", "name": "narrow the navigator window, then slide it", "keeps_items": true,
+     "do": ["drag 105,732 692,732", "drag 887,732 496,732"], "undo": ["click 1044,123", "hover 1075,300"]},
+    {"id": "G6", "name": "drag on the share axis to rescale it", "keeps_items": true,
+     "do": ["drag 75,256 75,478"], "undo": ["click 1044,123", "hover 1075,300"]},
+    {"id": "G7", "name": "switch Solar off in the legend", "keeps_items": true,
+     "do": ["click 773,73"], "undo": ["click 773,73"]},
+    {"id": "G8", "name": "move the cursor on the generation plot (linked cursor)", "keeps_items": false,
+     "do": ["hover 520,650"], "undo": ["hover 1075,650"]},
+    {"id": "G9", "name": "drag across the generation plot to zoom into 2024 (linked zoom)", "keeps_items": true,
+     "do": ["drag 692,650 887,650"], "undo": ["click 1044,123", "hover 1075,300"]}
+  ]
+}

@@ -1,0 +1,176 @@
+{
+ "question": "Q4: Has Germany turned from an electricity exporter into an importer since 2021, and which neighbours do we buy from / sell to most?",
+ "status": "assumed",
+ "personas": [
+  {
+   "id": "S1",
+   "name": "Lena, editorial journalist on the Bundesnetzagentur web team",
+   "source": "assumed (course scenario; no named real person given)",
+   "primary": true,
+   "need": "\"Decide what the article states about each claim (cleaner? recovered? who replaced nuclear? dependent on neighbours? safer on bad days?), and which concrete months/episodes to use as examples\"",
+   "moment": "\"Sitting down to write the \\\"cleaner and more secure?\\\" article; needs each claim backed by a dateable figure she can cite and a chart readers will trust\"",
+   "viewport": [
+    1440,
+    800
+   ],
+   "knows": "\"Comfortable with energy-market terms (generation mix, wholesale price, imports/exports, nuclear phase-out) and with reading line/area/bar charts; not a data scientist\""
+  }
+ ],
+ "items": [
+  {
+   "id": "I1",
+   "task": "T4a",
+   "kind": "claim",
+   "ask": "What is the main message?",
+   "truth": "Germany has turned from a net electricity exporter into a net importer (since 2023): it now buys more from its neighbours than it sells to them",
+   "source": "Q4 real need"
+  },
+  {
+   "id": "I2",
+   "task": "T4a",
+   "kind": "text",
+   "ask": "In which year did Germany's yearly net balance turn from net exporter to net importer? (as YYYY)",
+   "truth": [
+    "2023"
+   ],
+   "source": "T4a Testable as"
+  },
+  {
+   "id": "I3",
+   "task": "T4a",
+   "kind": "number",
+   "ask": "How much more electricity did Germany import than export over the whole of 2025? (TWh)",
+   "truth": 18.2,
+   "tolerance": 1,
+   "source": "T4a Testable as; Q4 real need"
+  },
+  {
+   "id": "I4",
+   "task": "T4b",
+   "kind": "text",
+   "ask": "In 2024, which neighbour ranked third among those Germany bought the most electricity from (gross imports)? (country name)",
+   "truth": [
+    "Switzerland"
+   ],
+   "source": "T4b: rank neighbours by country_gross_import"
+  },
+  {
+   "id": "I5",
+   "task": "T4b",
+   "kind": "set",
+   "ask": "Which four neighbours did Germany sell the most electricity to in 2025 (gross exports)? (list of country names)",
+   "truth": [
+    "Austria",
+    "Poland",
+    "Czech Republic",
+    "Switzerland"
+   ],
+   "source": "T4b Testable as"
+  },
+  {
+   "id": "I6",
+   "task": "T4b",
+   "kind": "number",
+   "ask": "In 2025, how much more electricity did Germany buy from France than it sold to France? (TWh)",
+   "truth": 20.0,
+   "tolerance": 1,
+   "source": "T4b: net shown alongside (D1)"
+  },
+  {
+   "id": "I7",
+   "task": "T4c",
+   "kind": "number",
+   "ask": "By how much did Germany's average daily gas-fired output in November 2024 differ from November 2021–2022? (GWh per day, negative if lower)",
+   "truth": 82,
+   "tolerance": 10,
+   "source": "T4c: electricity made, by source"
+  },
+  {
+   "id": "I8",
+   "task": "T4c",
+   "kind": "number",
+   "ask": "By how much did average daily electricity use (grid load) in April–September 2025 differ from the same months of 2021–2022? (GWh per day, negative if lower)",
+   "truth": -102,
+   "tolerance": 10,
+   "source": "T4c: electricity used"
+  },
+  {
+   "id": "I9",
+   "task": "T4c",
+   "kind": "number",
+   "ask": "By how much did the average German wholesale price in February 2025 differ from February 2021–2022? (€/MWh, negative if lower)",
+   "truth": 40,
+   "tolerance": 10,
+   "source": "T4c: price"
+  },
+  {
+   "id": "I10",
+   "task": "T4c",
+   "kind": "text",
+   "ask": "Within April–September 2025, in which month were Germany's net imports largest? (as YYYY-MM)",
+   "truth": [
+    "2025-08",
+    "August 2025"
+   ],
+   "source": "T4c: how trade ran through the chosen months"
+  }
+ ],
+ "needs": [
+  {
+   "id": "N1",
+   "persona": "S1",
+   "value": "time",
+   "need": "Without operating the page, she can see that Germany went from net exporter to net importer, and in which year",
+   "source": "\"works to a publish deadline\"; \"Determine whether Germany flipped from net exporter to net importer\" (T4)"
+  },
+  {
+   "id": "N2",
+   "persona": "S1",
+   "value": "insight",
+   "need": "After at most one click, the neighbours that matter are named and ordered by how much is traded, buying and selling kept apart",
+   "source": "\"name the countries that matter\" (Q4 real need); \"rank the neighbours it trades most with\" (T4)"
+  },
+  {
+   "id": "N3",
+   "persona": "S1",
+   "value": "confidence",
+   "need": "After at most one click, the net-balance and neighbour figures she would cite are printed as numbers with their unit and the period they cover",
+   "source": "\"needs each claim backed by a dateable figure she can cite\" (S1, moment of use)"
+  },
+  {
+   "id": "N4",
+   "persona": "S1",
+   "value": "insight",
+   "need": "After at most one click, she can judge how large net imports are compared with the electricity Germany uses",
+   "source": "\"that Germany now depends on its neighbours for power\" ... \"must settle these with transparent evidence before publishing\" (Problem)"
+  },
+  {
+   "id": "N5",
+   "persona": "S1",
+   "value": "insight",
+   "need": "For a run of months she chooses herself, the page shows what price, generation and demand did alongside the imports",
+   "source": "\"for any run of months, analyse what went with the imports: price, generation, demand\" (Q4 real need)"
+  },
+  {
+   "id": "N6",
+   "persona": "S1",
+   "value": "time",
+   "need": "After at most one click, she can pick out a concrete month of heavy net imports, by name, to quote as an example",
+   "source": "\"needs to extract trends, exact dates and concrete example periods to quote\" (S1, context of use)"
+  },
+  {
+   "id": "N7",
+   "persona": "S1",
+   "value": "confidence",
+   "need": "Where it sets the imports beside price, generation or demand, the page says or clearly words this as what went with them, not what caused them",
+   "source": "\"Cause is not in the data\" (Q4, Data); \"a chart readers will trust\" (S1, moment of use)"
+  },
+  {
+   "id": "N8",
+   "persona": "S1",
+   "value": "essence",
+   "need": "The export/import answer and its comparisons can be read without any unexplained statistical measure or data-science term",
+   "source": "\"Comfortable with energy-market terms ... and with reading line/area/bar charts; not a data scientist\" (S1, knowledge)"
+  }
+ ]
+}

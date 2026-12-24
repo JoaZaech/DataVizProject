@@ -1,0 +1,811 @@
+{
+ "label": "first run",
+ "readers": {
+  "r1": {
+   "I1": "12-month mean renewables share rose from ~37 % to 61.6 % (Dec 2025), passing 50 % around 2022-23; single months swing widely",
+   "I2": 43.7,
+   "I3": 61.6,
+   "I8": [
+    "2022-03",
+    "2022-08"
+   ],
+   "I5": [
+    "2023-07",
+    "2024-04",
+    "2024-09",
+    "2025-05",
+    "2025-06",
+    "2025-08",
+    "2025-09",
+    "2025-10"
+   ],
+   "I7": 52.2,
+   "I9": 48.7,
+   "I10": "2024-09"
+  },
+  "r2": {
+   "I1": "12-month mean renewables share rose from ~37 % to 61.6 % (Dec 2025), passing 50 % around 2022-23; single months swing widely",
+   "I2": 43.7,
+   "I3": 61.6,
+   "I8": [
+    "2022-03",
+    "2022-08"
+   ],
+   "I5": [
+    "2023-07",
+    "2024-04",
+    "2024-09",
+    "2025-05",
+    "2025-06",
+    "2025-08",
+    "2025-09",
+    "2025-10"
+   ],
+   "I7": 52.2,
+   "I9": 48.7,
+   "I10": "2024-09"
+  },
+  "r3": {
+   "I1": "12-month mean renewables share rose from ~37 % to 61.6 % (Dec 2025), passing 50 % around 2022-23; single months swing widely",
+   "I2": 43.7,
+   "I3": 61.6,
+   "I8": [
+    "2022-03",
+    "2022-08"
+   ],
+   "I5": [
+    "2023-07",
+    "2024-04",
+    "2024-09",
+    "2025-05",
+    "2025-06",
+    "2025-08",
+    "2025-09",
+    "2025-10"
+   ],
+   "I7": 52.2,
+   "I9": 48.7,
+   "I10": "2024-09"
+  }
+ },
+ "claims": {
+  "I1": {
+   "r1": false,
+   "r2": false,
+   "r3": false
+  }
+ },
+ "blind": {
+  "I1": true,
+  "I2": 41,
+  "I3": 56,
+  "I8": [
+   "2022-12"
+  ],
+  "I5": [
+   "2023-07",
+   "2023-12",
+   "2024-02",
+   "2024-04",
+   "2024-05",
+   "2025-04",
+   "2025-05",
+   "2025-06",
+   "2025-09",
+   "2025-10"
+  ],
+  "I7": 49,
+  "I9": 49,
+  "I10": "2024-02"
+ },
+ "shown": {
+  "I1": {
+   "shown": true,
+   "where": "card shows the 12-month mean for Dec 2021 (on hover) and Dec 2025, and counts wind + solar months over half"
+  }
+ },
+ "steps": {
+  "I2": {
+   "r1": 1,
+   "r2": 1,
+   "r3": 1
+  },
+  "I3": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  },
+  "I8": {
+   "r1": 2,
+   "r2": 2,
+   "r3": 3
+  },
+  "I5": {
+   "r1": 18,
+   "r2": 16,
+   "r3": 15
+  },
+  "I7": {
+   "r1": 1,
+   "r2": 1,
+   "r3": 1
+  },
+  "I9": {
+   "r1": 1,
+   "r2": 1,
+   "r3": 1
+  },
+  "I10": {
+   "r1": 18,
+   "r2": 16,
+   "r3": 15
+  }
+ },
+ "judges": {
+  "S1": {
+   "N1": {
+    "met": true,
+    "evidence": "12-month mean line rises to a printed 61.6 %; 2021 value only read off the line"
+   },
+   "N2": {
+    "met": false,
+    "evidence": "no months marked or listed; only counts; wind+solar has no % line"
+   },
+   "N3": {
+    "met": false,
+    "evidence": "hover prints wind % and solar % separately, no combined share"
+   },
+   "N4": {
+    "met": true,
+    "evidence": "lines, areas, share bar"
+   },
+   "N5": {
+    "met": false,
+    "evidence": "conventional lines, TWh plot and toggles compete"
+   },
+   "N6": {
+    "met": true,
+    "evidence": "'% of generation' subtitle"
+   },
+   "N7": {
+    "met": false,
+    "evidence": "no mention of pumped storage"
+   },
+   "N8": {
+    "met": true,
+    "evidence": "'Source: SMARD'"
+   }
+  },
+  "neutral": {
+   "N1": {
+    "met": true,
+    "evidence": "12-month mean line rises to a printed 61.6 %; 2021 value only read off the line"
+   },
+   "N2": {
+    "met": false,
+    "evidence": "no months marked or listed; only counts; wind+solar has no % line"
+   },
+   "N3": {
+    "met": false,
+    "evidence": "hover prints wind % and solar % separately, no combined share"
+   },
+   "N4": {
+    "met": true,
+    "evidence": "lines, areas, share bar"
+   },
+   "N5": {
+    "met": false,
+    "evidence": "conventional lines, TWh plot and toggles compete"
+   },
+   "N6": {
+    "met": true,
+    "evidence": "'% of generation' subtitle"
+   },
+   "N7": {
+    "met": false,
+    "evidence": "no mention of pumped storage"
+   },
+   "N8": {
+    "met": true,
+    "evidence": "'Source: SMARD'"
+   }
+  }
+ },
+ "numbers": [
+  {
+   "what": "start: card, 'Months over 50 %', Wind + solar",
+   "shown": 8,
+   "truth": 8.0,
+   "tolerance": 0
+  },
+  {
+   "what": "start: card, '12-month mean to Dec 2025', Renewables %",
+   "shown": 61.6,
+   "truth": 61.599,
+   "tolerance": 0.05
+  },
+  {
+   "what": "start: drawn peak of the thin 'Renewables' line %",
+   "shown": 75.96,
+   "truth": 75.956,
+   "tolerance": 0.5
+  },
+  {
+   "what": "limit dragged to 60: card, 'Months over 60 %', Renewables",
+   "shown": 18,
+   "truth": 18.0,
+   "tolerance": 0
+  },
+  {
+   "what": "limit dragged to 60: card, 'Months over 60 %', Wind + solar",
+   "shown": 1,
+   "truth": 1.0,
+   "tolerance": 0
+  },
+  {
+   "what": "zoomed to 2022: card, 'Week of 26 Dec 2022', Renewables %",
+   "shown": 72.8,
+   "truth": 72.824,
+   "tolerance": 0.05
+  },
+  {
+   "what": "zoomed to 2022: drawn low of the thin 'Renewables' line %",
+   "shown": 26.37,
+   "truth": 26.368,
+   "tolerance": 0.5
+  },
+  {
+   "what": "zoomed to 2022: thick line at the cursor, card label '12-month mean to Dec 2022' %",
+   "shown": 48.94,
+   "truth": 48.73,
+   "tolerance": 0.5
+  },
+  {
+   "what": "zoomed with +: card, '12-month mean to Dec 2024', Renewables %",
+   "shown": 61.3,
+   "truth": 61.269,
+   "tolerance": 0.05
+  },
+  {
+   "what": "Solar switched off: card, 'Months over 50 %', Wind + solar",
+   "shown": 8,
+   "truth": 8.0,
+   "tolerance": 0
+  }
+ ],
+ "page_errors": 0,
+ "notes": [
+  "Desktop 1440x800 only; no touch or narrow screen",
+  "Test marked assumed: the user has not confirmed items or needs",
+  "No contrast persona"
+ ],
+ "found": {
+  "G1": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G2": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G3": {
+   "r1": false,
+   "r2": false,
+   "r3": false
+  },
+  "G4": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G5": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G6": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G7": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G8": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G9": {
+   "r1": false,
+   "r2": false,
+   "r3": false
+  }
+ },
+ "craft": [
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "Every mark can be identified without going back and forth to a legend",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Lines and areas carry no direct labels; identifying them means going to the top legend or side panel."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Plot lines carry no direct labels; two green and two brown lines need the top legend to decode."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "The marks that answer the question stand out most",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Wind+solar share is never drawn and no months over 50% are marked; only a small side-panel count '8'."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Wind + solar over 50% months are unmarked anywhere; only a small '8' count in the side panel."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "Views read against each other use the same colour, position and size for the same thing, and a scale that differs says so",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Wind, solar, other, conventional keep colours; time positions align; lower panel is labelled TWh."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Shared time axis, consistent wind/solar/conventional colours; lower plot's different scale is labelled TWh."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G1",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Readout sits in the side panel; only a thin cursor line and dots overlay the plots."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Readout sits in the side panel; plot shows only a thin cursor line and small dots."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G1",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Cursor line and dots at the month; side panel headed 'Feb 2022'."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Cursor line and dots at Feb 2022; panel header reads 'Feb 2022'."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G1",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Cursor line spans share and TWh plots; navigator keeps the full range as overview."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Cursor runs through both plots and panel updates; navigator is a full-range overview."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G2",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Line and pill read 60 %, panel says 'Months over 60 %', Reset link appears."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Handle reads 60%, dashed line moved to 60, panel says 'Months over 60 %'."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G2",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Panel counts update to the 60 % limit; a percent limit has no meaning on the TWh plot."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Line and panel counts follow 60%; a percentage limit plainly doesn't apply to TWh plots."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G2",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "At 72 and 145 ms the pill reads '60 %' while the line sits near 55 and 57.5 on the axis."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "At 72 and 145 ms the handle reads 60 % while the line sits near 55 and 58 on the axis."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G2",
+   "ask": "Every item can be followed; none is covered on the way",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Only the limit line and pill move; data lines stay visible and traceable."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Only the limit line and handle move; data lines stay visible and unobstructed."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G2",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Only the dragged limit line moves; data marks stay put."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Only the dragged limit line travels; data lines hold still."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G3",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "X axis shows Apr 2022 to 2024, navigator window narrowed, Reset zoom enabled."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Axis shows Apr, Jul, Oct 2022; navigator window narrowed; Reset zoom enabled."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G3",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Share plot, TWh plot and navigator window all reflect the 2022 range."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Both plots zoom to 2022 and the navigator window marks that span."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G4",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "X axis narrowed to 2023-2024, navigator window shown, Reset zoom enabled."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Axis now spans 2023-2024, navigator window narrowed, Reset zoom enabled."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G4",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Both plots share the zoomed range; navigator window marks it."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Upper and lower plots share the zoomed range; navigator window shows it."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G5",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "X axis shows Apr 2022 onward, navigator window moved, Reset zoom enabled."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Axis runs Apr 2022 to 2024; navigator window moved; Reset zoom enabled."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G5",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Both plots and navigator window agree on the range."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Both plots and navigator window show the same slid range."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G6",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Share axis now reads 35-70 %, Reset zoom enabled, Reset link shown."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Share axis now reads 35-70 %; Reset zoom and Reset are enabled."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G6",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Only the share axis was rescaled; TWh plot has its own unit and stays."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Only the share axis changed; the lower TWh plot has its own unit, so staying put is plain."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G6",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "At 72 and 144 ms ticks are unevenly spaced, labels overprint (65/90), so gridlines and lines disagree."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "At 72 ms tick labels overlap ('65/70') and are unevenly spaced, so lines don't match the axis."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G6",
+   "ask": "Every item can be followed; none is covered on the way",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Lines stay continuous and traceable through frames; only the peak leaves the top of the range."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Each line stays traceable across frames; only the peak leaves the plot at the new top."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G6",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Same lines move, due to the user's axis rescale."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Same lines stretch vertically as the share scale changes."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G7",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Solar is unchecked and struck through; Reset link appears."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Solar legend entry is unchecked, struck through and shaded; Reset appears."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G7",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Side panel still shows Solar 1.51 TWh with swatch, in the bar and 'Wind + solar 8', unmarked."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Lower plot and navigator drop solar, but the panel still shows Solar row and bar segment unmarked."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G7",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "TWh axis is fixed; layers only settle down to their new stack, briefly leaving a gap."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "TWh axis stays fixed; remaining stacks settle against it."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G7",
+   "ask": "Every item can be followed; none is covered on the way",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Wind and other-renewable layers remain visible and followable while solar is removed."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Solar drops out; wind and other renewable remain clearly traceable while the gap closes."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G7",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Other-renewable layer drops because solar beneath it was removed."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Other-renewable band slides down because solar was removed beneath it."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G8",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Readout is in the side panel; only a thin line and dots on the plots."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Readout is in the side panel; only a thin cursor line and dots on the plots."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G8",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Cursor line at the month; panel headed 'Feb 2023'."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Cursor line at Feb 2023; panel header reads 'Feb 2023'."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G8",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Cursor line and dots also appear on the share plot; navigator is full-range overview."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Cursor spans both plots and panel updates; navigator stays as overview."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G9",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "X axis shows Apr-Oct 2024, navigator window on 2024, Reset zoom enabled."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Axis shows Apr, Jul, Oct 2024; navigator window narrowed; Reset zoom enabled."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G9",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Share plot, TWh plot and navigator window all show the 2024 range."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Upper plot zooms with the lower one; navigator window marks 2024."
+    }
+   }
+  }
+ ]
+}

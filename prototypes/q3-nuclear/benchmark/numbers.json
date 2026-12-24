@@ -1,0 +1,62 @@
+[
+ {
+  "what": "start, source list: net imports change",
+  "shown": 111.0,
+  "truth": 110.963,
+  "tolerance": 0.05
+ },
+ {
+  "what": "start, source list: coal change",
+  "shown": -156.7,
+  "truth": -156.716,
+  "tolerance": 0.05
+ },
+ {
+  "what": "start, country list: France change",
+  "shown": 58.0,
+  "truth": 57.951,
+  "tolerance": 0.05
+ },
+ {
+  "what": "start, source list: demand (grid load) before",
+  "shown": 1281.9,
+  "truth": 1281.912,
+  "tolerance": 0.05
+ },
+ {
+  "what": "Month interval, column tooltip: net imports 1-31 Aug 2023",
+  "shown": 176.2,
+  "truth": 176.184,
+  "tolerance": 0.05
+ },
+ {
+  "what": "Month interval, drawn After line: net imports Dec 2023",
+  "shown": -89.0,
+  "truth": -89.007,
+  "tolerance": 4
+ },
+ {
+  "what": "Coal hidden, drawn column top 13-19 Aug 2023 (shown sources)",
+  "shown": 975.5,
+  "truth": 975.529,
+  "tolerance": 8
+ },
+ {
+  "what": "Renewables row picked, line tooltip: 13-19 Aug 2022",
+  "shown": 497.6,
+  "truth": 497.575,
+  "tolerance": 0.05
+ },
+ {
+  "what": "France row picked, line tooltip: 10-16 Dec 2022",
+  "shown": -58.6,
+  "truth": -58.569,
+  "tolerance": 0.05
+ },
+ {
+  "what": "Day interval, column tooltip: renewables 10 Mar 2024",
+  "shown": 1004.5,
+  "truth": 1004.501,
+  "tolerance": 0.05
+ }
+]

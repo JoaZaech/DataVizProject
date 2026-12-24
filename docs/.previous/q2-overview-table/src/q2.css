@@ -1,0 +1,20 @@
+/* The price chart's legend sits in its heading; its line keys show the line's weight. */
+.q-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 24px; margin-bottom: 4px; }
+.q-head h2 { margin: 0; }
+.q-head .k-item[data-weight] .k-key { opacity: 1; }
+.q-head .k-item[data-weight="thin"] .k-key { border-top-width: 1px; }
+.q-head .k-item[data-weight="line"] .k-key { border-top-width: 3px; }
+.q-tip { z-index: 8; }
+.k-body g.label[tabindex] { cursor: help; }
+.k-body[data-panel="price"] rect.hit { cursor: pointer; }
+.k-thumb .q-head .k-legend { pointer-events: none; }
+/* Three rows of charts need more height than the kit's minimum; a smaller window scrolls. */
+.k-page { min-height: 860px; }
+.q-facts { width: 100%; border-collapse: collapse; color: var(--head); font-size: 12px; line-height: 1.3; }
+.q-facts td { padding: 1px 0 1px 8px; text-align: right; white-space: nowrap; }
+.q-facts td:first-child { padding-left: 0; text-align: left; color: var(--text); }
+.q-facts tr.years td { font-weight: 600; }
+.q-facts tr.phase td { color: var(--muted); padding-bottom: 4px; }
+.q-facts tr.head td { font-weight: 600; padding-top: 4px; border-bottom: 1px solid var(--grid); }
+.k-panel:not(:first-child) h2 { font-size: 13px; margin-bottom: 2px; }
+.k-panel:not(:first-child) h2 .k-unit { font-size: 12px; line-height: 1.3; }

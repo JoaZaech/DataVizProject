@@ -1,0 +1,62 @@
+[
+ {
+  "what": "untouched: crisis average price, EUR/MWh",
+  "shown": 224,
+  "truth": 224.08,
+  "tolerance": 0.5
+ },
+ {
+  "what": "untouched: days above the line",
+  "shown": 360,
+  "truth": 360.0,
+  "tolerance": 0.5
+ },
+ {
+  "what": "untouched: demand cost more than at the base price, EUR billion",
+  "shown": 99,
+  "truth": 99.38,
+  "tolerance": 0.5
+ },
+ {
+  "what": "line dragged to 200: share of days below, %",
+  "shown": 87,
+  "truth": 87.4,
+  "tolerance": 0.5
+ },
+ {
+  "what": "line dragged to 200: days above the line",
+  "shown": 210,
+  "truth": 210.0,
+  "tolerance": 0.5
+ },
+ {
+  "what": "pointing at Aug 2022: 'Not explained by these', EUR/MWh",
+  "shown": 404,
+  "truth": 404.1,
+  "tolerance": 0.5
+ },
+ {
+  "what": "'Highest day in month' off: monthly-average line at Aug 2022 on the rescaled axis, EUR/MWh",
+  "shown": 465,
+  "truth": 465.18,
+  "tolerance": 8
+ },
+ {
+  "what": "Aug 2022 opened, pointing at 26 Aug: 'Demand x price', EUR M/day",
+  "shown": 891,
+  "truth": 890.98,
+  "tolerance": 0.5
+ },
+ {
+  "what": "Aug 2022 opened: 'Imports cost', EUR M/day",
+  "shown": 64,
+  "truth": 63.69,
+  "tolerance": 0.5
+ },
+ {
+  "what": "Jun 2023 opened: 'Most imports from France', GWh/day",
+  "shown": 42,
+  "truth": 43.68,
+  "tolerance": 0.5
+ }
+]

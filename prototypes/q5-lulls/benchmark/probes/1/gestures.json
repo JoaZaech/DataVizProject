@@ -1,0 +1,15 @@
+{
+  "viewport": [1440, 800],
+  "gestures": [
+    {"id": "G1", "name": "hover a day's dot: readout and the day lit in all panels", "keeps_items": true,
+     "do": ["hover 563,214"], "undo": ["hover 1200,33"]},
+    {"id": "G2", "name": "hover a table row: the episode's days lit in all panels", "keeps_items": true,
+     "do": ["hover 900,190"], "undo": ["hover 1200,33"]},
+    {"id": "G3", "name": "click a table row: the episode's highlight stays", "keeps_items": true,
+     "do": ["click 900,214"], "undo": ["click 900,214"]},
+    {"id": "G4", "name": "hover an average segment: its number of days", "keeps_items": true,
+     "do": ["hover 495,361"], "undo": ["hover 1200,33"]},
+    {"id": "G5", "name": "hover the title: definition of a low day", "keeps_items": true,
+     "do": ["hover 129,33"], "undo": ["hover 1200,33"]}
+  ]
+}

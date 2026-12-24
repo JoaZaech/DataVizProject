@@ -1,0 +1,12 @@
+{
+  "viewport": [1440, 800],
+  "gestures": [
+    {"id": "G1", "name": "drag the line from 130 to 200 euro", "keeps_items": true, "do": ["hover 1036,2", "hover 1036,307", "drag 995,307 995,289"], "undo": ["click 1390,34"]},
+    {"id": "G2", "name": "point at Aug 2022 on the price chart (linked cursor)", "keeps_items": true, "do": ["hover 387,220"], "undo": ["click 1349,93"]},
+    {"id": "G3", "name": "mouse wheel moves through time, one month on from Aug 2022", "keeps_items": true, "do": ["hover 387,220", "scroll 387,220 100"], "undo": ["click 1349,93"]},
+    {"id": "G4", "name": "click Aug 2022, small charts show its days", "keeps_items": false, "do": ["click 387,220"], "undo": ["click 1349,93"]},
+    {"id": "G5", "name": "point at 26 Aug 2022 inside the month (day breakdown)", "keeps_items": true, "do": ["click 387,220", "hover 427,670"], "undo": ["click 1349,93"]},
+    {"id": "G6", "name": "switch off Highest day in month in the legend", "keeps_items": true, "do": ["click 230,108"], "undo": ["click 230,108"]},
+    {"id": "G7", "name": "point at a month on the Power plants small chart (cursor linked from a second view)", "keeps_items": true, "do": ["hover 508,490"], "undo": ["click 1349,93"]}
+  ]
+}

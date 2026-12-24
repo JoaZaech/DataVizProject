@@ -1,0 +1,53 @@
+/* What Q5 adds to the kit: its marks, its tables and the definition controls. */
+.define { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px 20px; }
+.define .k-value { min-width: 172px; white-space: nowrap; }
+.define input[type="range"] { width: 120px; }
+
+/* The drill-down gives the chart the room of two panels. */
+.k-page.drill .k-stage { --areas: "main main side" "cal cal cal" !important; }
+.k-page.drill .k-panel[style*="grid-area: fill"] { display: none; }
+
+.k-body text.tag { font-size: 12px; pointer-events: none; }
+.k-body circle.echo { r: 5px; fill: var(--strong) !important; opacity: 1 !important; }
+.k-body rect.day.echo { stroke: var(--strong); stroke-width: 2; }
+.k-body rect.sel { fill: none; stroke: var(--strong); stroke-width: 1.5; pointer-events: none; }
+.k-body line.cursor { stroke: var(--strong); stroke-width: 1; pointer-events: none; }
+.k-body path.part, .k-body path.load { pointer-events: none; }
+
+.scroll { position: absolute; inset: 0; overflow: auto; }
+table.fill, table.spells, table.card { width: 100%; border-collapse: collapse; color: var(--head); }
+.fill th, .spells th, .card th { font-weight: 400; text-align: left; }
+.fill thead th, .spells thead th, .card thead th { position: sticky; top: 0; z-index: 1; background: var(--surface); color: var(--muted); border-bottom: 1px solid var(--line); vertical-align: bottom; }
+i:is(.fill i, .card i, .legend i) { display: inline-block; width: 9px; height: 9px; margin-right: 5px; border-radius: 2px; }
+
+.fill th[scope="row"] { white-space: nowrap; padding-right: 8px; }
+.fill th button, .spells th button { font: inherit; color: inherit; background: none; border: 0; border-radius: 4px; cursor: pointer; }
+.fill th button { width: 100%; padding: 2px 4px; text-align: right; }
+.fill th button small { display: block; font-size: 11px; }
+.fill th button[aria-pressed="true"] { background: var(--strong); color: #fff; }
+:is(.fill, .spells) th button:focus-visible { outline: 2px solid var(--strong); }
+.fill td { min-width: 56px; padding: 1px 4px; text-align: right; white-space: nowrap; }
+.fill td .cell { display: flex; align-items: center; justify-content: flex-end; gap: 4px; }
+.fill td .track { position: relative; flex: 1; height: 9px; }
+.fill td .track i { position: absolute; top: 0; height: 100%; margin: 0; border-radius: 0; }
+.fill td .track b { position: absolute; top: -2px; bottom: -2px; width: 1px; background: var(--strong); }
+.fill td .n { width: 30px; font-size: 12px; }
+.fill td:nth-child(2), .fill th:nth-child(2) { background: var(--bg); }
+.fill tr.group th { padding-top: 5px; color: var(--muted); font-size: 12px; border-bottom: 1px solid var(--grid); }
+.fill tr.sum > * { font-weight: 600; border-top: 1px solid var(--line); }
+
+.spells th button { padding: 2px 0; }
+.spells :is(th, td) + :is(th, td) { padding-left: 8px; text-align: right; }
+.spells td { padding-block: 3px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+.spells td small { display: block; color: var(--muted); font-size: 11px; }
+.spells tbody tr { cursor: pointer; }
+.spells tbody tr:hover { background: var(--band); }
+.spells tbody tr:focus-visible { outline: 2px solid var(--strong); outline-offset: -2px; }
+
+.card :is(th, td) + :is(th, td), .card thead th + th { padding-left: 6px; text-align: right; }
+.card td { padding-block: 2px; white-space: nowrap; }
+.card tr.sum > * { border-top: 1px solid var(--line); font-weight: 600; }
+.head { display: flex; justify-content: space-between; align-items: baseline; margin: 0; font-size: 15px; color: var(--head); }
+.head span { font-size: 12px; color: var(--muted); }
+.foot { color: var(--muted); font-size: 12px; }
+.legend { position: absolute; top: 0; left: 48px; right: 0; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 12px; }

@@ -1,0 +1,785 @@
+{
+ "rules": 4,
+ "gestures": [
+  {
+   "id": "G1",
+   "name": "drag the line from 130 to 200 euro"
+  },
+  {
+   "id": "G2",
+   "name": "point at Aug 2022 on the price chart (linked cursor)"
+  },
+  {
+   "id": "G3",
+   "name": "mouse wheel moves through time, one month on from Aug 2022"
+  },
+  {
+   "id": "G4",
+   "name": "click Aug 2022, small charts show its days"
+  },
+  {
+   "id": "G5",
+   "name": "point at 26 Aug 2022 inside the month (day breakdown)"
+  },
+  {
+   "id": "G6",
+   "name": "switch off Highest day in month in the legend"
+  },
+  {
+   "id": "G7",
+   "name": "point at a month on the Power plants small chart (cursor linked from a second view)"
+  }
+ ],
+ "checks": [
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "only names and values, no sentences",
+   "ok": false,
+   "detail": "8: \"€/MWh · drag the line, click a month\"; \"15 months · average €224/MWh · 360 days above the line\"; \"€130 · 74% of days below ↕\"; \"/MWh · Jan–Aug 2021: €62\"; \"fuel, CO₂ and more: not in data\"; \"Demand cost about €99 billion more than at the Jan–Aug 2021 \""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "text stands out from its background",
+   "ok": false,
+   "detail": "3: \"Wind + solar\" 3.8:1; \"Gas\" 3.3:1; \"Imports\" 3.9:1"
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "fits a 1024 px window",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 drag the line from 130 to 200 euro",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 drag the line from 130 to 200 euro",
+   "check": "only names and values, no sentences",
+   "ok": false,
+   "detail": "4: \"13 months · average €234/MWh · 210 days above the line\"; \"€200 · 87% of days below ↕\"; \"Demand cost about €91 billion more than at the Jan–Aug 2021 \"; \"Most imports from: Denmark 26 · Netherlands 22 · Czech Repub\""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 drag the line from 130 to 200 euro",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 drag the line from 130 to 200 euro",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 drag the line from 130 to 200 euro",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 drag the line from 130 to 200 euro",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 drag the line from 130 to 200 euro",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "82 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 drag the line from 130 to 200 euro",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 drag the line from 130 to 200 euro",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G1 drag the line from 130 to 200 euro",
+   "check": "marks travel instead of jumping",
+   "ok": true,
+   "detail": "5 marks changed place or shape, 5 of them in visible steps"
+  },
+  {
+   "part": "Motion",
+   "where": "G1 drag the line from 130 to 200 euro",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "349 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G1 drag the line from 130 to 200 euro",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 17 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G1 drag the line from 130 to 200 euro",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 point at Aug 2022 on the price chart (linked cursor)",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 point at Aug 2022 on the price chart (linked cursor)",
+   "check": "only names and values, no sentences",
+   "ok": false,
+   "detail": "1: \"Most imports from: Netherlands 31 · Denmark 27 · Czech Repub\""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 point at Aug 2022 on the price chart (linked cursor)",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 point at Aug 2022 on the price chart (linked cursor)",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 point at Aug 2022 on the price chart (linked cursor)",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 point at Aug 2022 on the price chart (linked cursor)",
+   "check": "text stands out from its background",
+   "ok": false,
+   "detail": "4: \"Wind + solar 379\" 3.8:1; \"Gas 84\" 3.3:1; \"Imports 135\" 3.9:1; \"Imports 64\" 3.9:1"
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 point at Aug 2022 on the price chart (linked cursor)",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "4 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 point at Aug 2022 on the price chart (linked cursor)",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 point at Aug 2022 on the price chart (linked cursor)",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 mouse wheel moves through time, one month on from Aug 2022",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 mouse wheel moves through time, one month on from Aug 2022",
+   "check": "only names and values, no sentences",
+   "ok": false,
+   "detail": "1: \"Most imports from: Netherlands 31 · Czech Republic 21 · Denm\""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 mouse wheel moves through time, one month on from Aug 2022",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 mouse wheel moves through time, one month on from Aug 2022",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 mouse wheel moves through time, one month on from Aug 2022",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 mouse wheel moves through time, one month on from Aug 2022",
+   "check": "text stands out from its background",
+   "ok": false,
+   "detail": "4: \"Wind + solar 427\" 3.8:1; \"Gas 68\" 3.3:1; \"Imports 116\" 3.9:1; \"Imports 42\" 3.9:1"
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 mouse wheel moves through time, one month on from Aug 2022",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "3 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 mouse wheel moves through time, one month on from Aug 2022",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 mouse wheel moves through time, one month on from Aug 2022",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "only names and values, no sentences",
+   "ok": false,
+   "detail": "1: \"Most imports from: Netherlands 31 · Denmark 27 · Czech Repub\""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "feedback within 1000 ms",
+   "ok": true,
+   "detail": "79 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "target is at least 24 px",
+   "ok": true,
+   "detail": "904x182 px"
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "reachable by keyboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "433 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 17 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G4 click Aug 2022, small charts show its days",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 point at 26 Aug 2022 inside the month (day breakdown)",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 point at 26 Aug 2022 inside the month (day breakdown)",
+   "check": "only names and values, no sentences",
+   "ok": false,
+   "detail": "3: \"/MWh · Aug 2022 average: €465\"; \"What moved it from Aug 2022 average, €/MWh\"; \"Most imports from: Denmark 29 · Netherlands 26 · Norway 25 G\""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 point at 26 Aug 2022 inside the month (day breakdown)",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 point at 26 Aug 2022 inside the month (day breakdown)",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 point at 26 Aug 2022 inside the month (day breakdown)",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 point at 26 Aug 2022 inside the month (day breakdown)",
+   "check": "text stands out from its background",
+   "ok": false,
+   "detail": "4: \"Wind + solar 336\" 3.8:1; \"Gas 104\" 3.3:1; \"Imports 139\" 3.9:1; \"Imports 97\" 3.9:1"
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 point at 26 Aug 2022 inside the month (day breakdown)",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "5 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 point at 26 Aug 2022 inside the month (day breakdown)",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 point at 26 Aug 2022 inside the month (day breakdown)",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "feedback within 1000 ms",
+   "ok": true,
+   "detail": "68 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "target is at least 24 px",
+   "ok": true,
+   "detail": "187x24 px"
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "reachable by keyboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "marks travel instead of jumping",
+   "ok": true,
+   "detail": "9 marks changed place or shape, 9 of them in visible steps"
+  },
+  {
+   "part": "Motion",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "434 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 17 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G6 switch off Highest day in month in the legend",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 point at a month on the Power plants small chart (cursor linked from a second view)",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 point at a month on the Power plants small chart (cursor linked from a second view)",
+   "check": "only names and values, no sentences",
+   "ok": false,
+   "detail": "1: \"Most imports from: Netherlands 31 · Denmark 27 · Czech Repub\""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 point at a month on the Power plants small chart (cursor linked from a second view)",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 point at a month on the Power plants small chart (cursor linked from a second view)",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 point at a month on the Power plants small chart (cursor linked from a second view)",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 point at a month on the Power plants small chart (cursor linked from a second view)",
+   "check": "text stands out from its background",
+   "ok": false,
+   "detail": "4: \"Wind + solar 379\" 3.8:1; \"Gas 84\" 3.3:1; \"Imports 135\" 3.9:1; \"Imports 64\" 3.9:1"
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 point at a month on the Power plants small chart (cursor linked from a second view)",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "4 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 point at a month on the Power plants small chart (cursor linked from a second view)",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 point at a month on the Power plants small chart (cursor linked from a second view)",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "strings": [
+  "The power price crisis",
+  "Day-ahead price",
+  "€/MWh · drag the line, click a month",
+  "Monthly average",
+  "Highest day in month",
+  "Supply and demand alone (estimate)",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "0",
+  "100",
+  "200",
+  "300",
+  "400",
+  "500",
+  "600",
+  "700",
+  "Crisis Oct 2021 – Dec 2022",
+  "15 months · average €224/MWh · 360 days above the line",
+  "€130 · 74% of days below ↕",
+  "Oct 2021 – Dec 2022",
+  "The whole crisis",
+  "€224",
+  "/MWh · Jan–Aug 2021: €62",
+  "What moved it from Jan–Aug 2021, €/MWh",
+  "Jan–Aug 2021",
+  "62",
+  "Demand lower",
+  "−26 GWh/day × €0.07",
+  "−2",
+  "More wind + solar",
+  "+40 GWh/day × €0.07",
+  "−3",
+  "Less nuclear",
+  "−71 GWh/day × €0.07",
+  "+5",
+  "Not explained by these",
+  "fuel, CO₂ and more: not in data",
+  "+162",
+  "224",
+  "Crisis",
+  "Demand cost, €M/day",
+  "301",
+  "85",
+  "Imports, GWh/day",
+  "123",
+  "132",
+  "Imports cost, €M/day",
+  "30",
+  "9",
+  "Exports, GWh/day",
+  "204",
+  "167",
+  "Exports earned, €M/day",
+  "42",
+  "Neighbours’ price, €/MWh",
+  "218",
+  "Price rise per extra GWh, €",
+  "0.29",
+  "0.07",
+  "Days above the line",
+  "360 of 457",
+  "0 of 243",
+  "Demand cost about €99 billion more than at the Jan–Aug 2021 price.",
+  "Most imports from: Denmark 27 · Netherlands 21 · Czech Republic 20 GWh/day",
+  "Demand, wind + solar",
+  "GWh/day",
+  "1,000",
+  "1,500",
+  "2,000",
+  "Demand",
+  "Wind + solar",
+  "Power plants",
+  "Coal",
+  "Gas",
+  "Nuclear",
+  "Imports and exports",
+  "Imports",
+  "Exports",
+  "What the demand cost",
+  "€M/day at the day-ahead price",
+  "Demand × price",
+  "Imports cost, exports earned",
+  "€M/day at the German price",
+  "20",
+  "40",
+  "60",
+  "Source: SMARD. Money figures: daily energy × daily day-ahead price, an estimate, not what consumers paid."
+ ],
+ "leads": [
+  "start: 68 line(s) in rgb(227, 221, 216) have 1.3:1 contrast; below 3:1 only gridlines and context should be",
+  "start: 10 line(s) in rgb(207, 200, 194) have 1.7:1 contrast; below 3:1 only gridlines and context should be"
+ ],
+ "page_errors": [],
+ "raw": {
+  "G1": {
+   "mutated": true,
+   "lag": 82,
+   "near": 0,
+   "motion": {
+    "moved": 5,
+    "animated": 5,
+    "gone": 0,
+    "born": 0,
+    "ms": 349,
+    "gap": 17
+   }
+  },
+  "G2": {
+   "mutated": true,
+   "lag": 4,
+   "near": 193,
+   "motion": null
+  },
+  "G3": {
+   "mutated": true,
+   "lag": 3,
+   "near": 193,
+   "motion": null
+  },
+  "G4": {
+   "mutated": true,
+   "lag": 79,
+   "near": 0,
+   "motion": {
+    "moved": 19,
+    "animated": 9,
+    "gone": 57,
+    "born": 29,
+    "ms": 433,
+    "gap": 17
+   }
+  },
+  "G5": {
+   "mutated": true,
+   "lag": 5,
+   "near": 0,
+   "motion": null
+  },
+  "G6": {
+   "mutated": true,
+   "lag": 68,
+   "near": 0,
+   "motion": {
+    "moved": 9,
+    "animated": 9,
+    "gone": 3,
+    "born": 0,
+    "ms": 434,
+    "gap": 17
+   }
+  },
+  "G7": {
+   "mutated": true,
+   "lag": 4,
+   "near": 60,
+   "motion": null
+  }
+ }
+}

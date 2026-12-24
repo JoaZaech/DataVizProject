@@ -1,0 +1,22 @@
+/* What Q5 adds to the kit: its marks and its table. */
+.k-body circle.day, .k-body g.lit, .k-body g.labels, .k-body line.average { pointer-events: none; }
+.k-body line.average { stroke-width: 2.5; }
+/* A click on a dot keeps nothing, so the pointer must not promise it. The kit sets the cursor inline. */
+.k-body rect.k-points { cursor: default !important; }
+
+/* Ten rows and a two-line header have to fit the price row without scrolling, and the supply plots need the height. */
+.k-panel h2 { margin-bottom: 4px; }
+table.episodes { width: 100%; height: min(100%, 300px); border-collapse: collapse; line-height: 1.25; color: var(--head); }
+.episodes th { padding: 0 0 2px 12px; font-weight: 400; color: var(--muted); text-align: right; vertical-align: bottom; }
+.episodes thead tr:first-child th:first-child { padding-left: 4px; text-align: left; }
+.episodes th.group { text-align: center; border-bottom: 1px solid var(--line); }
+.episodes thead { border-bottom: 1px solid var(--line); }
+.episodes td { padding: 0 0 0 12px; text-align: right; white-space: nowrap; }
+.episodes td:first-child { padding-left: 4px; text-align: left; }
+.episodes th:last-child, .episodes td:last-child { padding-right: 4px; }
+.episodes tbody tr { cursor: pointer; }
+.episodes tbody tr:is(:hover, .lit, .kept) { background: var(--band); }
+.episodes tbody tr.kept td:first-child { box-shadow: inset 3px 0 0 var(--head); }
+.episodes tbody tr:focus-visible { outline: 2px solid var(--strong); outline-offset: -2px; }
+@media (min-width: 801px) { .episodes th { white-space: nowrap; } }
+@media (max-width: 500px) { .episodes thead tr th:not(.group), .episodes tbody td { padding-left: 6px; } }

@@ -1,0 +1,62 @@
+[
+ {
+  "what": "highest-dot label, 19 Aug 2022, EUR/MWh",
+  "shown": 515,
+  "truth": 515.1,
+  "tolerance": 0.5
+ },
+ {
+  "what": "half-year average label, low days Jul-Dec 2021, EUR/MWh",
+  "shown": 220,
+  "truth": 219.514,
+  "tolerance": 0.5
+ },
+ {
+  "what": "year average label, 2024 conventional, GWh/day",
+  "shown": 798,
+  "truth": 797.501,
+  "tolerance": 0.5
+ },
+ {
+  "what": "year average label, 2025 net imports, GWh/day",
+  "shown": 189,
+  "truth": 189.169,
+  "tolerance": 0.5
+ },
+ {
+  "what": "after hover dot: tooltip 12 Dec 2024 net imports, GWh/day",
+  "shown": 319,
+  "truth": 318.553,
+  "tolerance": 0.5
+ },
+ {
+  "what": "after hover dot: tooltip 12 Dec 2024 wind+solar % of grid load",
+  "shown": 3.4,
+  "truth": 3.439,
+  "tolerance": 0.05
+ },
+ {
+  "what": "after hover average segment: Days, low days Jan-Jun 2024",
+  "shown": 8,
+  "truth": 8.0,
+  "tolerance": 0
+ },
+ {
+  "what": "after hover title: low-day cut-off, % of grid load",
+  "shown": 18.9,
+  "truth": 18.871,
+  "tolerance": 0.05
+ },
+ {
+  "what": "after hover 8-17 Dec 2022 row: days lit in the price panel",
+  "shown": 10,
+  "truth": 10.0,
+  "tolerance": 0
+ },
+ {
+  "what": "after click 20-22 Dec 2021 row: highest lit dot read off price axis, EUR/MWh",
+  "shown": 432,
+  "truth": 431.97,
+  "tolerance": 5
+ }
+]

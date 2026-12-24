@@ -1,0 +1,935 @@
+{
+ "label": "first run",
+ "readers": {
+  "r1": {
+   "I1": "net exporter 2021-22 to net importer from 2023; 2025 18.2 TWh, France largest on balance",
+   "I2": "2023",
+   "I3": 18.2,
+   "I4": "Switzerland",
+   "I5": [
+    "Austria",
+    "Poland",
+    "Czech Republic",
+    "Switzerland"
+   ],
+   "I6": 20.0,
+   "I7": 82,
+   "I8": -102,
+   "I9": 40,
+   "I10": "2025-08"
+  },
+  "r2": {
+   "I1": "same",
+   "I2": "2023",
+   "I3": 18.2,
+   "I4": "Switzerland",
+   "I5": [
+    "Austria",
+    "Poland",
+    "Czech Republic",
+    "Switzerland"
+   ],
+   "I6": 20.0,
+   "I7": 82,
+   "I8": -102,
+   "I9": 40,
+   "I10": "2025-08"
+  },
+  "r3": {
+   "I1": "same",
+   "I2": "2023",
+   "I3": 18.2,
+   "I4": "Switzerland",
+   "I5": [
+    "Austria",
+    "Poland",
+    "Czech Republic",
+    "Switzerland"
+   ],
+   "I6": 20.0,
+   "I7": 82,
+   "I8": -102,
+   "I9": 40,
+   "I10": "2025-08"
+  }
+ },
+ "claims": {
+  "I1": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  }
+ },
+ "blind": {
+  "I1": true,
+  "I2": 2023,
+  "I3": 22,
+  "I4": "Netherlands",
+  "I5": [
+   "Austria",
+   "Netherlands",
+   "Poland",
+   "Switzerland"
+  ],
+  "I6": 12,
+  "I7": 70,
+  "I8": -70,
+  "I9": 40,
+  "I10": "2025-06"
+ },
+ "shown": {},
+ "steps": {
+  "I2": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  },
+  "I3": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  },
+  "I4": {
+   "r1": 1,
+   "r2": 1,
+   "r3": 1
+  },
+  "I5": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  },
+  "I6": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  },
+  "I7": {
+   "r1": 3,
+   "r2": 3,
+   "r3": 3
+  },
+  "I8": {
+   "r1": 4,
+   "r2": 3,
+   "r3": 4
+  },
+  "I9": {
+   "r1": 3,
+   "r2": 3,
+   "r3": 3
+  },
+  "I10": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  }
+ },
+ "judges": {
+  "S1": {
+   "N1": {
+    "met": true,
+    "evidence": ""
+   },
+   "N2": {
+    "met": true,
+    "evidence": ""
+   },
+   "N3": {
+    "met": true,
+    "evidence": ""
+   },
+   "N4": {
+    "met": true,
+    "evidence": ""
+   },
+   "N5": {
+    "met": true,
+    "evidence": ""
+   },
+   "N6": {
+    "met": true,
+    "evidence": ""
+   },
+   "N7": {
+    "met": false,
+    "evidence": "Analysis view is headed 'How it happened: 2025' and nowhere says these only went with the imports"
+   },
+   "N8": {
+    "met": true,
+    "evidence": ""
+   }
+  },
+  "neutral": {
+   "N1": {
+    "met": true,
+    "evidence": ""
+   },
+   "N2": {
+    "met": true,
+    "evidence": ""
+   },
+   "N3": {
+    "met": true,
+    "evidence": ""
+   },
+   "N4": {
+    "met": true,
+    "evidence": ""
+   },
+   "N5": {
+    "met": true,
+    "evidence": ""
+   },
+   "N6": {
+    "met": true,
+    "evidence": ""
+   },
+   "N7": {
+    "met": false,
+    "evidence": "Analysis view is headed 'How it happened: 2025' and nowhere says these only went with the imports"
+   },
+   "N8": {
+    "met": true,
+    "evidence": ""
+   }
+  }
+ },
+ "numbers": [
+  {
+   "what": "Start: yearly column 2023, printed label (TWh)",
+   "shown": -8.6,
+   "truth": -8.566,
+   "tolerance": 0.05
+  },
+  {
+   "what": "Start: monthly column Aug 2023, read off the y axis (TWh)",
+   "shown": -5.5,
+   "truth": -5.462,
+   "tolerance": 0.25
+  },
+  {
+   "what": "After clicking the 2022 column: Exports 2022, Switzerland (TWh)",
+   "shown": 17.1,
+   "truth": 17.063,
+   "tolerance": 0.05
+  },
+  {
+   "what": "After dragging Apr-Sep 2023: Imports, France (TWh)",
+   "shown": 7.8,
+   "truth": 7.808,
+   "tolerance": 0.05
+  },
+  {
+   "what": "After All years: Net balance 2021-2025, France (TWh)",
+   "shown": -49.1,
+   "truth": -49.103,
+   "tolerance": 0.05
+  },
+  {
+   "what": "After From = Apr 2023: Net balance Apr 2023-Dec 2025, France (TWh)",
+   "shown": -50.6,
+   "truth": -50.609,
+   "tolerance": 0.05
+  },
+  {
+   "what": "Hover Jun 2023: tooltip Imports (TWh)",
+   "shown": 6.2,
+   "truth": 6.384,
+   "tolerance": 0.05
+  },
+  {
+   "what": "Analysis tab, 2025: title 'Germany used N less' (GWh a day)",
+   "shown": 82,
+   "truth": 81.511,
+   "tolerance": 0.5
+  },
+  {
+   "what": "Analysis tab, 2025: 'Bought N a day from neighbours' (GWh a day)",
+   "shown": 55,
+   "truth": 54.792,
+   "tolerance": 0.5
+  },
+  {
+   "what": "Analysis tab, Apr-Sep 2023: first step's tooltip 'Week of 27 Mar 2023', Made (GWh a day)",
+   "shown": 1279,
+   "truth": 1353.076,
+   "tolerance": 0.5
+  }
+ ],
+ "page_errors": 0,
+ "notes": [
+  "Desktop 1440x800 only; no touch or narrow screen",
+  "Test marked assumed: the user has not confirmed items or needs",
+  "No contrast persona"
+ ],
+ "found": {
+  "G1": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G2": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G3": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G4": {
+   "r1": false,
+   "r2": false,
+   "r3": false
+  },
+  "G5": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G6": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G7": {
+   "r1": false,
+   "r2": true,
+   "r3": true
+  },
+  "G8": {
+   "r1": false,
+   "r2": true,
+   "r3": true
+  },
+  "G9": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G10": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  }
+ },
+ "craft": [
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "Every mark can be identified without going back and forth to a legend",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Country names, values, panel titles and Net exports/Net imports axis labels identify marks without the legend."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Panel titles (Imports, Exports), Net exports/imports axis labels and signed value labels identify marks; legend barely needed."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "The marks that answer the question stand out most",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Saturated blue/orange bars with bold yearly values and labelled neighbour bars dominate the muted page."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Saturated blue/orange bars with bold year values dominate the pale background; neighbour rankings are sorted and labelled."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "Views read against each other use the same colour, position and size for the same thing, and a scale that differs says so",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Blue/orange consistent; three neighbour panels share one TWh scale; year and month charts state per year/per month."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Blue exports, orange imports everywhere; three neighbour lists share pixels-per-TWh; year and month scales labelled differently."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G1",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "2022 column shaded, month window covers 2022, From/To and all three panel titles say 2022."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "2022 column shaded, month brush on 2022, lists titled 2022, From/To updated, Reset appears."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G1",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Month window and Imports, Exports, Net panels all switch to 2022."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "2022 appears in year column, month window and all three neighbour list titles."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G1",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "73–146 ms: Net balance bars straddle zero, e.g. blue bar reaching into negative values; labels already show final numbers."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "73 ms: Net balance France bar floats from about -10 to +3, not anchored at the zero line."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G1",
+   "ask": "Every item can be followed; none is covered on the way",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Rows cross mid-transition: names and values overprint (Netherlands/Denmark unreadable) and bars cover each other."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "73-146 ms: reordering bars, country names and values overprint each other and are unreadable."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G1",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Same named neighbours move to new ranks as values change; month window slides to the chosen year."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Country bars keep their names and slide to new ranks; the month window slides to the chosen year."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G2",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Window over Apr–Sep 2023, From/To, tooltip and panel titles all state it."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Brush over Apr-Sep 2023, 'Apr–Sep 2023' chip, list titles and From/To show it."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G2",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Lists update, but the year chart drops all shading; nothing marks 2023 as partly selected."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Year chart shows no mark at all for the selected Apr-Sep 2023, with no explanation."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G2",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "70 ms: axis ticks unevenly spaced and overprinted (8, 1214); bars don't match labels against them."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "70-139 ms: axis ticks bunch unevenly (…6 8 12 14 10) and net bars straddle zero."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G2",
+   "ask": "Every item can be followed; none is covered on the way",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "70–139 ms: rows overprint (Norway/Austria, Belgium/Sweden); bars and labels cover each other."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Mid-transition, bars and labels stack on top of each other (e.g. Belgium/Sweden, Luxembourg group)."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G2",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Named neighbours re-rank with new values; window moves to the dragged months."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Same country bars resize and re-rank; the month window slides to the new selection."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G3",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "2024 shaded in year chart, window on 2024, From/To and titles say 2024."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "2024 column shaded, brush on 2024 with '2024' chip, list titles and From/To say 2024."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G3",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Year chart, month window and all three neighbour panels show 2024."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Year chart, month window and all three lists show 2024."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G3",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "72–144 ms: Switzerland's orange bar and Netherlands' blue bar straddle zero on the wrong sides."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "72-144 ms: Net bars (Switzerland, Netherlands) cross or float off the zero line."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G3",
+   "ask": "Every item can be followed; none is covered on the way",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "72–144 ms: Norway/Switzerland, Belgium/Netherlands and others overprint; bars overlap."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "72-144 ms: overlapping bars with overprinted names, e.g. Netherlands over Switzerland."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G3",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Same named neighbours re-rank because values changed; window moves to 2024."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Country bars move to new ranks as values change; window slides back a year."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G4",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Narrow window on August 2023, From/To and panel titles say Aug 2023."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "One-month brush on Aug 2023, lists titled Aug 2023, From and To both Aug 2023."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G4",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Lists show Aug 2023, but the year chart has no mark for 2023 at all."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Year chart gives no sign that Aug 2023 is selected, though month chart and lists do."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G4",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "73 ms: scale already 0–2.5 while bars are mid-way (France past 1.6); net bars straddle zero."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "73 ms: Austria and others' orange bars extend past zero despite negative values."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G4",
+   "ask": "Every item can be followed; none is covered on the way",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "73–146 ms: names and values pile up unreadably (Austria/Norway, Belgium/Sweden); bars overlap."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "73-146 ms: rows collide; names such as Sweden/Switzerland and values are printed over each other."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G4",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Named neighbours re-rank for new values; window shrinks to the clicked month."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Same country bars re-rank and rescale with the new month; window slides there."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G5",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "From Apr 2023, window from April 2023 on, titles 'Apr 2023 – Dec 2025'."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "From reads Apr 2023, brush starts there, list titles say Apr 2023 – Dec 2025."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G5",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Year chart shades only 2024 and 2025, omitting the selected April–December 2023."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Year chart shades only 2024 and 2025; the nine selected months of 2023 are not shown."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G6",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "All years button dark, From Jan 2021, whole month chart shaded, titles 2021–2025."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "All years button filled, brush spans everything, titles say 2021–2025."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G6",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Lists and month chart show 2021–2025; year chart shows all five years, none singled out."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Month chart is fully shaded but the year chart drops all shading, unlike other selections."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G6",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "73–146 ms: x ticks collide and are unevenly placed (40/20, 20 60), so bars can't match them."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "73-146 ms: tick labels collide and are out of order (40 20 50; 20 60), bars misread."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G6",
+   "ask": "Every item can be followed; none is covered on the way",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Rows overprint heavily at 73–146 ms; bars cover neighbouring bars and labels."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "73-146 ms: bars and labels overlap heavily during re-ranking."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G6",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Same neighbours re-rank with new totals; window expands to all months."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Country bars keep identity and re-rank on new totals; window edge widens to 2021."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G7",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "No tooltip; only a pale row band behind the France bars."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Hover only tints and bolds the France rows; nothing covers any bar."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G7",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "France rows are bold with grey band in the lists."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "France row is tinted and bold."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G7",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "France highlighted in Imports, Exports and Net balance alike."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "France is highlighted in Imports, Exports and Net; time charts are national totals."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G8",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "No tooltip; only a pale row band behind the Denmark bars."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Only a row tint and bold name for Denmark; no bar is covered."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G8",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Denmark rows bold with grey band."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Denmark row is tinted and bold."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G8",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Denmark highlighted in all three neighbour panels."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Denmark is highlighted in all three neighbour lists."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G9",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Tooltip sits in empty space above the bars; no bar is hidden."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Readout sits above the bars near the top of the month chart; no bar is hidden."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G9",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Tooltip says Aug 2023, but no bar is highlighted; chart under it looks identical to the untouched page."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Readout names Aug 2023 with its values; nothing is filtered."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G9",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": null,
+     "evidence": "Does not apply: a hover readout picks or filters nothing; other panels stay on 2025."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "A transient readout; lists plainly still say 2025, so nothing was filtered."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G10",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Analysis tab active; heading reads 'How it happened: Apr–Sep 2023'."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Analysis tab active; heading reads 'How it happened: Apr–Sep 2023'."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G10",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Weekly charts and comparison panels all carry Apr–Sep 2023."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Weekly axis and lower panels all refer to Apr–Sep 2023."
+    }
+   }
+  }
+ ]
+}

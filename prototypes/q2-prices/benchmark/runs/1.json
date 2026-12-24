@@ -1,0 +1,719 @@
+{
+ "label": "first run",
+ "readers": {
+  "r1": {
+   "I1": "crisis Oct 2021 - Dec 2022 averaging 224 vs 62, fell back to ~100; most of the rise not explained by demand, wind+solar, nuclear (no reader named the Aug 2022 peak at a glance)",
+   "I2": "2022-08-26",
+   "I11": 215,
+   "I4": "2023-01",
+   "I5": 469,
+   "I6": 84,
+   "I7": 336,
+   "I12": "2022-04-26",
+   "I9": 64,
+   "I13": [
+    "2021-05",
+    "2021-06",
+    "2021-07"
+   ]
+  },
+  "r2": {
+   "I1": "crisis Oct 2021 - Dec 2022 averaging 224 vs 62, fell back to ~100; most of the rise not explained by demand, wind+solar, nuclear (no reader named the Aug 2022 peak at a glance)",
+   "I2": "2022-08-26",
+   "I11": 215,
+   "I4": "2023-01",
+   "I5": 469,
+   "I6": 84,
+   "I7": 336,
+   "I12": "2022-04-26",
+   "I9": 64,
+   "I13": [
+    "2021-05",
+    "2021-06",
+    "2021-07"
+   ]
+  },
+  "r3": {
+   "I1": "crisis Oct 2021 - Dec 2022 averaging 224 vs 62, fell back to ~100; most of the rise not explained by demand, wind+solar, nuclear (no reader named the Aug 2022 peak at a glance)",
+   "I2": "2022-08-26",
+   "I11": 215,
+   "I4": "2023-01",
+   "I5": 469,
+   "I6": 84,
+   "I7": 336,
+   "I12": "2022-04-26",
+   "I9": 64,
+   "I13": [
+    "2021-05",
+    "2021-06",
+    "2021-07"
+   ]
+  }
+ },
+ "claims": {
+  "I1": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  }
+ },
+ "blind": {
+  "I1": true,
+  "I2": "2022-08-26",
+  "I11": 280,
+  "I4": "2023-01",
+  "I5": 430,
+  "I6": 125,
+  "I7": 360,
+  "I12": "2022-04-01",
+  "I9": 55,
+  "I13": [
+   "2021-06"
+  ]
+ },
+ "shown": {},
+ "steps": {
+  "I2": {
+   "r1": 2,
+   "r2": 2,
+   "r3": 2
+  },
+  "I11": {
+   "r1": 2,
+   "r2": 2,
+   "r3": 2
+  },
+  "I4": {
+   "r1": 1,
+   "r2": 1,
+   "r3": 2
+  },
+  "I5": {
+   "r1": 1,
+   "r2": 1,
+   "r3": 1
+  },
+  "I6": {
+   "r1": 1,
+   "r2": 1,
+   "r3": 1
+  },
+  "I7": {
+   "r1": 1,
+   "r2": 1,
+   "r3": 1
+  },
+  "I12": {
+   "r1": 2,
+   "r2": 2,
+   "r3": 2
+  },
+  "I9": {
+   "r1": 1,
+   "r2": 1,
+   "r3": 1
+  },
+  "I13": {
+   "r1": 6,
+   "r2": 8,
+   "r3": 6
+  }
+ },
+ "judges": {
+  "S1": {
+   "N1": {
+    "met": true,
+    "evidence": "peak visible late summer 2022 inside a crisis box; month not labelled"
+   },
+   "N2": {
+    "met": true,
+    "evidence": "header 'Crisis Oct 2021 - Dec 2022'; 'normal' never used"
+   },
+   "N3": {
+    "met": true,
+    "evidence": ""
+   },
+   "N4": {
+    "met": true,
+    "evidence": "weak: faint boundary lines, no crisis averages for coal/gas"
+   },
+   "N5": {
+    "met": true,
+    "evidence": ""
+   },
+   "N6": {
+    "met": false,
+    "evidence": "no rule for 'normal' stated, only a draggable 130 EUR line"
+   },
+   "N7": {
+    "met": false,
+    "evidence": "'What moved it' panel assigns exact amounts to demand, wind+solar, nuclear without calling them estimates"
+   },
+   "N8": {
+    "met": true,
+    "evidence": ""
+   }
+  },
+  "neutral": {
+   "N1": {
+    "met": true,
+    "evidence": "peak visible late summer 2022 inside a crisis box; month not labelled"
+   },
+   "N2": {
+    "met": true,
+    "evidence": "header 'Crisis Oct 2021 - Dec 2022'; 'normal' never used"
+   },
+   "N3": {
+    "met": true,
+    "evidence": ""
+   },
+   "N4": {
+    "met": true,
+    "evidence": "weak: faint boundary lines, no crisis averages for coal/gas"
+   },
+   "N5": {
+    "met": true,
+    "evidence": ""
+   },
+   "N6": {
+    "met": false,
+    "evidence": "no rule for 'normal' stated, only a draggable 130 EUR line"
+   },
+   "N7": {
+    "met": false,
+    "evidence": "'What moved it' panel assigns exact amounts to demand, wind+solar, nuclear without calling them estimates"
+   },
+   "N8": {
+    "met": true,
+    "evidence": ""
+   }
+  }
+ },
+ "numbers": [
+  {
+   "what": "untouched: crisis average price, EUR/MWh",
+   "shown": 224,
+   "truth": 224.08,
+   "tolerance": 0.5
+  },
+  {
+   "what": "untouched: days above the line",
+   "shown": 360,
+   "truth": 360.0,
+   "tolerance": 0.5
+  },
+  {
+   "what": "untouched: demand cost more than at the base price, EUR billion",
+   "shown": 99,
+   "truth": 99.38,
+   "tolerance": 0.5
+  },
+  {
+   "what": "line dragged to 200: share of days below, %",
+   "shown": 87,
+   "truth": 87.4,
+   "tolerance": 0.5
+  },
+  {
+   "what": "line dragged to 200: days above the line",
+   "shown": 210,
+   "truth": 210.0,
+   "tolerance": 0.5
+  },
+  {
+   "what": "pointing at Aug 2022: 'Not explained by these', EUR/MWh",
+   "shown": 404,
+   "truth": 404.1,
+   "tolerance": 0.5
+  },
+  {
+   "what": "'Highest day in month' off: monthly-average line at Aug 2022 on the rescaled axis, EUR/MWh",
+   "shown": 465,
+   "truth": 465.18,
+   "tolerance": 8
+  },
+  {
+   "what": "Aug 2022 opened, pointing at 26 Aug: 'Demand x price', EUR M/day",
+   "shown": 891,
+   "truth": 890.98,
+   "tolerance": 0.5
+  },
+  {
+   "what": "Aug 2022 opened: 'Imports cost', EUR M/day",
+   "shown": 64,
+   "truth": 63.69,
+   "tolerance": 0.5
+  },
+  {
+   "what": "Jun 2023 opened: 'Most imports from France', GWh/day",
+   "shown": 42,
+   "truth": 43.68,
+   "tolerance": 0.5
+  }
+ ],
+ "page_errors": 0,
+ "notes": [
+  "Desktop 1440x800 only; no touch or narrow screen",
+  "Test marked assumed: the user has not confirmed items or needs",
+  "No contrast persona"
+ ],
+ "found": {
+  "G1": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G2": {
+   "r1": true,
+   "r2": true,
+   "r3": false
+  },
+  "G3": {
+   "r1": false,
+   "r2": false,
+   "r3": false
+  },
+  "G4": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G5": {
+   "r1": true,
+   "r2": true,
+   "r3": false
+  },
+  "G6": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G7": {
+   "r1": true,
+   "r2": true,
+   "r3": false
+  }
+ },
+ "craft": [
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "Every mark can be identified without going back and forth to a legend",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Price chart's three lines are identified only by the checkbox legend above; no labels on the lines."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Price lines identified only via a top legend; small charts use colour keys; grey crisis lines in small charts unlabelled."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "The marks that answer the question stand out most",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Gas and coal sit in one small panel among five equal ones; the 700 peak is a thin grey line."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Price line and crisis box stand out, but gas and coal are thin lines in one small panel among five equals."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "Views read against each other use the same colour, position and size for the same thing, and a scale that differs says so",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Adjacent €M/day charts run 0–600 and 0–60 with no note; crisis is a box above, faint lines below."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Same years sit at different x positions and widths across charts; year labels placed differently from the price chart."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G1",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Line now at 200 with '€200 · 87%' label, crisis box reads Dec 2021 – Dec 2022, Reset appears."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Line reads €200 · 87%, crisis box now starts Dec 2021, Reset link appears."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G1",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Panel updates and the small charts' grey crisis lines shift to the new start, though faint."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Panel updates to Dec 2021 – Dec 2022; faint crisis-start lines in small charts shift accordingly."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G1",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "At 70 ms the dashed line sits near 160 on the axis while its label already says €200."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "At 70 ms the dashed line sits near 160 on the axis while already labelled €200."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G1",
+   "ask": "Every item can be followed; none is covered on the way",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Only the threshold line and label slide up; price lines stay visible and traceable in every frame."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Only the threshold line glides upward; it stays distinct and followable in every frame."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G1",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Same dashed line rises from 130 to 200, following the drag; price lines stay put."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "The same dashed threshold moves, because the user changed its value."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G2",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Values appear in chart headers and side panel; only small rings sit on the compared points."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Readouts sit in chart headers and side panel; cursor rings are hollow and leave lines visible."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G2",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Cursor line with rings, 'Aug 2022' in each chart header and as panel title."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Cursor line, Aug 2022 labels and Aug 2022 side panel."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G2",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "All six charts and the panel mark Aug 2022."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "All five small charts and the price chart show the cursor at Aug 2022."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G3",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Cursor moved to Sep 2022; headers and panel say Sep 2022."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Cursor and labels move to Sep 2022; panel headed Sep 2022."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G3",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Every chart shows the cursor and 'Sep 2022'; panel matches."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Every chart shows the Sep 2022 cursor and values."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G4",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "'Aug 2022 ×' chip, panel title, and small-chart axes now show days 7–28."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "'Aug 2022 ×' chip, month panel, and small-chart x axes switch to days."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G4",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Price chart keeps full range but Aug 2022 is marked only by a nearly invisible pale dot."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Price overview has only a near-invisible dot at Aug 2022; the picked month is not visibly marked there."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G4",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "At 87 ms the demand-cost ticks 600 and 800 overprint each other while the daily line is already drawn."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "At 87 ms demand-cost ticks 800 and 600 overprint and the line sits below its final values."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G4",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Monthly series are swapped for daily ones without morphing; only axis ticks visibly move."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Monthly 2021–2025 paths morph into daily August paths, so points slide between unrelated dates."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G5",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Readouts sit in headers and side panel; only a thin cursor and small rings on the plots."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Day readouts are in headers and side panel; only thin cursor and hollow rings on the lines."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G5",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "'26 Aug 2022' in every small-chart header and panel, labelled 'One day'; chip shows Aug 2022."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Cursor at day 26, '26 Aug 2022' labels, panel headed One day."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G5",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "All small charts put the cursor on day 26; price chart marks Aug 2022."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "All small charts cursor at 26 Aug; price chart cursor marks Aug 2022."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G6",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Legend entry unchecked, struck through and shaded; grey line gone, axis now to 500."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Legend box unchecked, struck through and tinted; y axis now tops at 500; Reset shown."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G6",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "The highest-day series exists only in the price chart, so other views rightly stay unchanged."
+    },
+    "craft": {
+     "met": null,
+     "evidence": "The hidden highest-day series appears in no other view, so nothing needs to propagate."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G6",
+   "ask": "In every frame the marks agree with the axis they are read against",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "At 87 ms ticks and lines are both mid-rescale and agree; 130 line stays at 130."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "In each frame peak and €130 line match the rescaling y ticks."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G6",
+   "ask": "Every item can be followed; none is covered on the way",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Grey line removed; remaining lines stretch upward with the axis, uncovered and traceable."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Remaining lines stretch upward smoothly; nothing covers them."
+    }
+   }
+  },
+  {
+   "part": "Motion",
+   "where": "G6",
+   "ask": "What moves is the same item, and it moves because its data or order changed",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Same lines stretch because the y-range shrank from 700 to 500 after removing a series."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Same monthly and estimate lines move, because removing a series rescales the axis."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G7",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "No tooltip over plots; values in headers, small rings on points."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Readouts in headers and side panel; no tooltip over the lines."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G7",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Cursor and 'Aug 2022' in each chart header and panel title."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Cursor, Aug 2022 labels and Aug 2022 panel."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G7",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Hovering Power plants marks Aug 2022 in all charts, including the price chart."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Cursor appears at Aug 2022 on the price chart and all small charts."
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "prototypes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "for d in q*/; do q=${d%/}; [ -f $q/app.html ] || continue; Q=$q vite build && mv $q/dist/$q/app.html $q/index.html && rm -r $q/dist || exit 1; done",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "d3": "^7.9.2"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

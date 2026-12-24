@@ -1,0 +1,69 @@
+/* Where Q4's design differs from the kit's usual behaviour. */
+
+/* a key, not a switch: a swatch without a tick */
+.k-legend { justify-content: flex-end; }
+.k-legend .k-item { cursor: default; margin-left: 0; }
+.k-legend .k-item:hover { background: none; }
+.k-legend .k-check::after { display: none; }
+
+/* one year is always selected, shown by the shading and the list headings: no chip */
+.k-chip { display: none !important; }
+
+.k-body :is(g.year, g.pick) { cursor: pointer; }
+/* the linked neighbour has to be found at a glance, more than the row tint alone gives */
+.k-body g.row.echo > text.name { font-weight: 600; fill: var(--head); }
+
+/* narrow window: the yearly labels need their column, and the Net list can give up some width */
+@media (max-width: 1199px) and (min-width: 1000px) {
+  main.k-page .k-stage { grid-template-columns: minmax(290px, 1fr) minmax(0, 1.15fr) minmax(0, 1.45fr); }
+}
+/* short window: lower row minima, so all rankings stay in one window */
+@media (max-height: 719px) and (min-width: 1000px) {
+  main.k-page .k-stage { grid-template-rows: auto minmax(200px, 1fr) minmax(264px, 1.3fr); }
+}
+/* below this width three ranked lists no longer fit side by side: stack, as the kit does from 800px down */
+@media (max-width: 999px) {
+  main.k-page { height: auto; min-height: 0; }
+  main.k-page .k-stage { grid-template: none; }
+  main.k-page .k-stage > * { grid-area: auto !important; }
+  main.k-page .k-body { flex: none; height: 320px; }
+}
+
+/* two views on one page */
+.tabs button, .all { padding: 5px 12px; color: var(--text); background: var(--surface); border: 0; cursor: pointer; }
+.tabs button + button { border-left: 1px solid var(--line); }
+.all { height: 32px; border: 1px solid var(--line); border-radius: 6px; }
+:is(.tabs button, .all)[aria-pressed="true"] { background: var(--strong); color: #fff; }
+:is(.tabs button, .all):focus-visible { outline: 2px solid var(--strong); outline-offset: 2px; }
+.pickers { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+
+.pickers[hidden], .all[hidden] { display: none; }
+
+@media (min-width: 1000px) {
+  main.k-page[data-tab="overview"] .k-stage { grid-template-areas: "legend legend legend" "yearly monthly monthly" "imports exports net"; }
+  main.k-page[data-tab="analysis"] { height: auto; min-height: 100%; }
+  main.k-page[data-tab="analysis"] .k-stage { flex: none; grid-template-areas: "legend legend legend" "cover cover cover" "bridge bridge price" "detail detail detail"; grid-template-columns: repeat(2, minmax(0, 1.4fr)) minmax(260px, 1fr); grid-template-rows: auto 260px 380px 330px; }
+}
+@media (max-width: 999px) {
+  main.k-page[data-tab="analysis"] .k-body { height: 300px; }
+}
+
+/* the window of months */
+.k-body rect.handle { fill: var(--strong); pointer-events: none; }
+.k-body rect.over { outline: none; touch-action: none; }
+.k-body rect.over:focus-visible { stroke: var(--strong); stroke-width: 2; }
+
+/* detail */
+.k-body path.usual { fill: none; stroke: var(--head); stroke-width: 1.5; stroke-dasharray: 5 3; }
+.k-body .cursor { stroke: var(--muted); pointer-events: none; }
+
+/* the two bars of demand and the steps between them */
+.k-body path.tie { fill-opacity: .14; }
+.k-body line.demand { stroke: var(--head); stroke-width: 3; }
+.k-body .part text.in { fill: #fff; pointer-events: none; }
+.k-body .part.echo rect { stroke: var(--head); stroke-width: 2; }
+.k-body tspan.in-imports { fill: #b35000; font-weight: 600; }
+.k-body tspan.in-exports { fill: #1D4E89; font-weight: 600; }
+.k-body svg.none > :not(text.none) { display: none; }
+.k-body line.join { stroke: var(--muted); stroke-dasharray: 2 2; }
+main.k-page[data-tab="analysis"] .k-legend { visibility: hidden; height: 0; overflow: hidden; }

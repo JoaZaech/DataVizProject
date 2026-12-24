@@ -1,0 +1,1119 @@
+{
+ "rules": 4,
+ "gestures": [
+  {
+   "id": "G1",
+   "name": "choose a year on its column"
+  },
+  {
+   "id": "G2",
+   "name": "drag a run of months on the monthly chart"
+  },
+  {
+   "id": "G3",
+   "name": "move the month window back a year"
+  },
+  {
+   "id": "G4",
+   "name": "click one month"
+  },
+  {
+   "id": "G5",
+   "name": "pick the first month in From"
+  },
+  {
+   "id": "G6",
+   "name": "show all years"
+  },
+  {
+   "id": "G7",
+   "name": "highlight a neighbour from the Imports list"
+  },
+  {
+   "id": "G8",
+   "name": "highlight a neighbour from the Net list"
+  },
+  {
+   "id": "G9",
+   "name": "read a month on hover"
+  },
+  {
+   "id": "G10",
+   "name": "carry the chosen months to Analysis"
+  }
+ ],
+ "checks": [
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "only names and values, no sentences",
+   "ok": false,
+   "detail": "1: \"TWh per month · drag to choose months\""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "check": "fits a 1024 px window",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 choose a year on its column",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 choose a year on its column",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 choose a year on its column",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 choose a year on its column",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 choose a year on its column",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G1 choose a year on its column",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 choose a year on its column",
+   "check": "feedback within 1000 ms",
+   "ok": true,
+   "detail": "17 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 choose a year on its column",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 choose a year on its column",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 choose a year on its column",
+   "check": "target is at least 24 px",
+   "ok": true,
+   "detail": "59x245 px"
+  },
+  {
+   "part": "Interaction",
+   "where": "G1 choose a year on its column",
+   "check": "reachable by keyboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G1 choose a year on its column",
+   "check": "marks travel instead of jumping",
+   "ok": true,
+   "detail": "53 marks changed place or shape, 53 of them in visible steps; 1 were deleted and redrawn"
+  },
+  {
+   "part": "Motion",
+   "where": "G1 choose a year on its column",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "364 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G1 choose a year on its column",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 18 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G1 choose a year on its column",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 drag a run of months on the monthly chart",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 drag a run of months on the monthly chart",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 drag a run of months on the monthly chart",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 drag a run of months on the monthly chart",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 drag a run of months on the monthly chart",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G2 drag a run of months on the monthly chart",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 drag a run of months on the monthly chart",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "15 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 drag a run of months on the monthly chart",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G2 drag a run of months on the monthly chart",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G2 drag a run of months on the monthly chart",
+   "check": "marks travel instead of jumping",
+   "ok": true,
+   "detail": "66 marks changed place or shape, 66 of them in visible steps"
+  },
+  {
+   "part": "Motion",
+   "where": "G2 drag a run of months on the monthly chart",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "348 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G2 drag a run of months on the monthly chart",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 17 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G2 drag a run of months on the monthly chart",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 move the month window back a year",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 move the month window back a year",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 move the month window back a year",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 move the month window back a year",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 move the month window back a year",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G3 move the month window back a year",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 move the month window back a year",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "9 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 move the month window back a year",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G3 move the month window back a year",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G3 move the month window back a year",
+   "check": "marks travel instead of jumping",
+   "ok": true,
+   "detail": "36 marks changed place or shape, 36 of them in visible steps"
+  },
+  {
+   "part": "Motion",
+   "where": "G3 move the month window back a year",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "360 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G3 move the month window back a year",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 18 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G3 move the month window back a year",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 click one month",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 click one month",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 click one month",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 click one month",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 click one month",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G4 click one month",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 click one month",
+   "check": "feedback within 1000 ms",
+   "ok": true,
+   "detail": "12 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 click one month",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 click one month",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 click one month",
+   "check": "target is at least 24 px",
+   "ok": true,
+   "detail": "908x215 px"
+  },
+  {
+   "part": "Interaction",
+   "where": "G4 click one month",
+   "check": "reachable by keyboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G4 click one month",
+   "check": "marks travel instead of jumping",
+   "ok": true,
+   "detail": "50 marks changed place or shape, 50 of them in visible steps; 16 were deleted and redrawn"
+  },
+  {
+   "part": "Motion",
+   "where": "G4 click one month",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "364 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G4 click one month",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 18 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G4 click one month",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 pick the first month in From",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 pick the first month in From",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 pick the first month in From",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 pick the first month in From",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 pick the first month in From",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G5 pick the first month in From",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 pick the first month in From",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "1 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 pick the first month in From",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G5 pick the first month in From",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 show all years",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 show all years",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 show all years",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 show all years",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 show all years",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G6 show all years",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 show all years",
+   "check": "feedback within 1000 ms",
+   "ok": true,
+   "detail": "11 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 show all years",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 show all years",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 show all years",
+   "check": "target is at least 24 px",
+   "ok": true,
+   "detail": "76x32 px"
+  },
+  {
+   "part": "Interaction",
+   "where": "G6 show all years",
+   "check": "reachable by keyboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Motion",
+   "where": "G6 show all years",
+   "check": "marks travel instead of jumping",
+   "ok": true,
+   "detail": "57 marks changed place or shape, 57 of them in visible steps; 10 were deleted and redrawn"
+  },
+  {
+   "part": "Motion",
+   "where": "G6 show all years",
+   "check": "done within 2000 ms",
+   "ok": true,
+   "detail": "365 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G6 show all years",
+   "check": "no stutter",
+   "ok": true,
+   "detail": "longest frame 18 ms"
+  },
+  {
+   "part": "Motion",
+   "where": "G6 show all years",
+   "check": "stops when the system asks for reduced motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 highlight a neighbour from the Imports list",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 highlight a neighbour from the Imports list",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 highlight a neighbour from the Imports list",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 highlight a neighbour from the Imports list",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 highlight a neighbour from the Imports list",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G7 highlight a neighbour from the Imports list",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 highlight a neighbour from the Imports list",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "17 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 highlight a neighbour from the Imports list",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G7 highlight a neighbour from the Imports list",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G8 highlight a neighbour from the Net list",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G8 highlight a neighbour from the Net list",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G8 highlight a neighbour from the Net list",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G8 highlight a neighbour from the Net list",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G8 highlight a neighbour from the Net list",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G8 highlight a neighbour from the Net list",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G8 highlight a neighbour from the Net list",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "17 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G8 highlight a neighbour from the Net list",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G8 highlight a neighbour from the Net list",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G9 read a month on hover",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G9 read a month on hover",
+   "check": "only names and values, no sentences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G9 read a month on hover",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G9 read a month on hover",
+   "check": "no label is cut off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G9 read a month on hover",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G9 read a month on hover",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G9 read a month on hover",
+   "check": "feedback within 100 ms",
+   "ok": true,
+   "detail": "1 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G9 read a month on hover",
+   "check": "controls stay where they were",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G9 read a month on hover",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G10 carry the chosen months to Analysis",
+   "check": "the page responds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G10 carry the chosen months to Analysis",
+   "check": "only names and values, no sentences",
+   "ok": false,
+   "detail": "6: \"week by week · the months with imports (orange below) are co\"; \"Electricity used and made in Germany, GWh a day\"; \"The difference is traded: exports (up) and imports (down)\"; \"What it made less of: mostly coal and nuclear\"; \"Grey: same months 2021–22 · colour: Apr–Sep 2023\"; \"Source: SMARD. Average day. Compared: the chosen months in w\""
+  },
+  {
+   "part": "Layout",
+   "where": "G10 carry the chosen months to Analysis",
+   "check": "no labels overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G10 carry the chosen months to Analysis",
+   "check": "no label is cut off",
+   "ok": false,
+   "detail": "1: \"1 Oct\" by 4 px"
+  },
+  {
+   "part": "Layout",
+   "where": "G10 carry the chosen months to Analysis",
+   "check": "text is at least 11 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Layout",
+   "where": "G10 carry the chosen months to Analysis",
+   "check": "text stands out from its background",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G10 carry the chosen months to Analysis",
+   "check": "feedback within 1000 ms",
+   "ok": true,
+   "detail": "2 ms"
+  },
+  {
+   "part": "Interaction",
+   "where": "G10 carry the chosen months to Analysis",
+   "check": "controls stay where they were",
+   "ok": false,
+   "detail": "10 moved"
+  },
+  {
+   "part": "Interaction",
+   "where": "G10 carry the chosen months to Analysis",
+   "check": "can be undone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "part": "Interaction",
+   "where": "G10 carry the chosen months to Analysis",
+   "check": "target is at least 24 px",
+   "ok": true,
+   "detail": "73x28 px"
+  },
+  {
+   "part": "Interaction",
+   "where": "G10 carry the chosen months to Analysis",
+   "check": "reachable by keyboard",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "strings": [
+  "Electricity trade with neighbours",
+  "TWh",
+  "All years",
+  "From",
+  "To",
+  "Overview",
+  "Analysis",
+  "Exports",
+  "Imports",
+  "Net balance by year",
+  "TWh per year",
+  "−30",
+  "−20",
+  "−10",
+  "0",
+  "10",
+  "20",
+  "30",
+  "+20.0",
+  "2021",
+  "+27.5",
+  "2022",
+  "−8.6",
+  "2023",
+  "−24.8",
+  "2024",
+  "−18.2",
+  "2025",
+  "Net exports",
+  "Net imports",
+  "Net balance by month",
+  "TWh per month · drag to choose months",
+  "−6",
+  "−4",
+  "−2",
+  "2",
+  "4",
+  "6",
+  "Imports 2025",
+  "5",
+  "15",
+  "25",
+  "France",
+  "20.8 TWh",
+  "Netherlands",
+  "11.8 TWh",
+  "Denmark",
+  "11.2 TWh",
+  "Norway",
+  "7.8 TWh",
+  "Austria",
+  "5.0 TWh",
+  "Switzerland",
+  "4.7 TWh",
+  "Belgium",
+  "4.5 TWh",
+  "Czech Republic",
+  "4.0 TWh",
+  "Sweden",
+  "2.9 TWh",
+  "Poland",
+  "0.8 TWh",
+  "Luxembourg",
+  "0.0 TWh",
+  "Exports 2025",
+  "12.6 TWh",
+  "10.0 TWh",
+  "9.3 TWh",
+  "7.6 TWh",
+  "5.9 TWh",
+  "3.6 TWh",
+  "2.6 TWh",
+  "1.6 TWh",
+  "0.4 TWh",
+  "Net balance 2025",
+  "−20.0 TWh",
+  "−7.7 TWh",
+  "−7.0 TWh",
+  "−5.9 TWh",
+  "−2.9 TWh",
+  "−2.4 TWh",
+  "+2.6 TWh",
+  "+2.9 TWh",
+  "+5.3 TWh",
+  "+7.6 TWh",
+  "+9.2 TWh",
+  "Source: SMARD"
+ ],
+ "leads": [
+  "start: 35 line(s) in rgb(227, 221, 216) have 1.3:1 contrast; below 3:1 only gridlines and context should be"
+ ],
+ "page_errors": [],
+ "raw": {
+  "G1": {
+   "mutated": true,
+   "lag": 17,
+   "near": 0,
+   "motion": {
+    "moved": 53,
+    "animated": 53,
+    "gone": 1,
+    "born": 1,
+    "ms": 364,
+    "gap": 18
+   }
+  },
+  "G2": {
+   "mutated": true,
+   "lag": 15,
+   "near": 0,
+   "motion": {
+    "moved": 66,
+    "animated": 66,
+    "gone": 0,
+    "born": 0,
+    "ms": 348,
+    "gap": 17
+   }
+  },
+  "G3": {
+   "mutated": true,
+   "lag": 9,
+   "near": 0,
+   "motion": {
+    "moved": 36,
+    "animated": 36,
+    "gone": 0,
+    "born": 0,
+    "ms": 360,
+    "gap": 18
+   }
+  },
+  "G4": {
+   "mutated": true,
+   "lag": 12,
+   "near": 0,
+   "motion": {
+    "moved": 50,
+    "animated": 50,
+    "gone": 16,
+    "born": 16,
+    "ms": 364,
+    "gap": 18
+   }
+  },
+  "G5": {
+   "mutated": true,
+   "lag": 1,
+   "near": 31,
+   "motion": {
+    "moved": 0,
+    "animated": 0,
+    "gone": 0,
+    "born": 0,
+    "ms": 0,
+    "gap": 0
+   }
+  },
+  "G6": {
+   "mutated": true,
+   "lag": 11,
+   "near": 0,
+   "motion": {
+    "moved": 57,
+    "animated": 57,
+    "gone": 10,
+    "born": 14,
+    "ms": 365,
+    "gap": 18
+   }
+  },
+  "G7": {
+   "mutated": true,
+   "lag": 17,
+   "near": 0,
+   "motion": null
+  },
+  "G8": {
+   "mutated": true,
+   "lag": 17,
+   "near": 0,
+   "motion": null
+  },
+  "G9": {
+   "mutated": true,
+   "lag": 1,
+   "near": 16,
+   "motion": null
+  },
+  "G10": {
+   "mutated": true,
+   "lag": 2,
+   "near": 0,
+   "motion": {
+    "moved": 145,
+    "animated": 0,
+    "gone": 43,
+    "born": 101,
+    "ms": 19,
+    "gap": 17
+   }
+  }
+ }
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "what": "start: card, 'Months over 50 %', Wind + solar",
+  "shown": 8,
+  "truth": 8.0,
+  "tolerance": 0
+ },
+ {
+  "what": "start: card, '12-month mean to Dec 2025', Renewables %",
+  "shown": 61.6,
+  "truth": 61.599,
+  "tolerance": 0.05
+ },
+ {
+  "what": "start: drawn peak of the thin 'Renewables' line %",
+  "shown": 75.96,
+  "truth": 75.956,
+  "tolerance": 0.5
+ },
+ {
+  "what": "limit dragged to 60: card, 'Months over 60 %', Renewables",
+  "shown": 18,
+  "truth": 18.0,
+  "tolerance": 0
+ },
+ {
+  "what": "limit dragged to 60: card, 'Months over 60 %', Wind + solar",
+  "shown": 1,
+  "truth": 1.0,
+  "tolerance": 0
+ },
+ {
+  "what": "zoomed to 2022: card, 'Week of 26 Dec 2022', Renewables %",
+  "shown": 72.8,
+  "truth": 72.824,
+  "tolerance": 0.05
+ },
+ {
+  "what": "zoomed to 2022: drawn low of the thin 'Renewables' line %",
+  "shown": 26.37,
+  "truth": 26.368,
+  "tolerance": 0.5
+ },
+ {
+  "what": "zoomed to 2022: thick line at the cursor, card label '12-month mean to Dec 2022' %",
+  "shown": 48.94,
+  "truth": 48.73,
+  "tolerance": 0.5
+ },
+ {
+  "what": "zoomed with +: card, '12-month mean to Dec 2024', Renewables %",
+  "shown": 61.3,
+  "truth": 61.269,
+  "tolerance": 0.05
+ },
+ {
+  "what": "Solar switched off: card, 'Months over 50 %', Wind + solar",
+  "shown": 8,
+  "truth": 8.0,
+  "tolerance": 0
+ }
+]

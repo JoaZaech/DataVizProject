@@ -1,0 +1,8 @@
+.k-page { min-height: 1100px; } /* four panels to investigate in: the page scrolls rather than squeezing them */
+.k-body .row { cursor: pointer; }
+.k-body .row .back { fill: transparent; }
+.k-body .row .back.picked { fill: var(--strong); fill-opacity: .08; }
+.k-body .row:hover .back { fill: var(--band); }
+.k-body .row .name { font-weight: 600; fill: var(--head); }
+.k-body .row.part text { font-weight: 400; fill: var(--muted); }
+.k-body .row .change { font-weight: 600; fill: var(--head); }

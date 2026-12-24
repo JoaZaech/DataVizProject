@@ -1,0 +1,546 @@
+{
+ "label": "first run",
+ "readers": {
+  "r1": {
+   "I1": "Conventional generation fell (about 1013 to 797 GWh/day, 2021 to 2025) while net imports rose (-1 to 189), so the two together stayed flat at 980-1010. Prices peaked in 2022 and have since settled at about 90-165, still above early 2021.",
+   "I2": "2022-08-19",
+   "I3": 515,
+   "I4": 693,
+   "I5": 120,
+   "I6": null,
+   "I7": 137.8,
+   "I8": 142.8,
+   "I9": -216,
+   "I10": 190
+  },
+  "r2": {
+   "I1": "Conventional fell from about 1000 to 800 GWh/day in 2024-2025 and net imports rose from about zero to 185, so together flat at roughly 1000. Prices peaked in 2022 and have since dropped to about 90-165.",
+   "I2": "2022-08-19",
+   "I3": 515,
+   "I4": 693,
+   "I5": 120,
+   "I6": null,
+   "I7": 138,
+   "I8": 143,
+   "I9": -216,
+   "I10": 190
+  },
+  "r3": {
+   "I1": "Relied less on conventional (1013 to 797) and more on net imports (-1 to 189), the two together roughly flat. Prices peaked in 2022 and have since fallen, though above early-2021 levels.",
+   "I2": "2022-08-19",
+   "I3": 515,
+   "I4": 693,
+   "I5": 120,
+   "I6": null,
+   "I7": 137.8,
+   "I8": 142.8,
+   "I9": -216,
+   "I10": 190
+  }
+ },
+ "claims": {
+  "I1": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  }
+ },
+ "blind": {
+  "I1": true,
+  "I2": "2022-12-12",
+  "I3": 432,
+  "I4": 1150,
+  "I5": -15,
+  "I6": [
+   "2024-11-02",
+   "2024-11-07"
+  ],
+  "I7": 115,
+  "I8": 142,
+  "I9": -290,
+  "I10": 220
+ },
+ "shown": {
+  "I6": {
+   "shown": false,
+   "where": "8-17 Dec 2022 is listed among highest-priced episodes only; nothing ranks runs by length"
+  },
+  "I7": {
+   "shown": false,
+   "where": "no yearly price mean; readers weighted half-year labels by day counts from two hovers"
+  },
+  "I8": {
+   "shown": false,
+   "where": "same as I7"
+  }
+ },
+ "steps": {
+  "I2": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  },
+  "I3": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  },
+  "I4": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  },
+  "I5": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  },
+  "I6": {
+   "r1": 2,
+   "r2": 2,
+   "r3": 2
+  },
+  "I7": {
+   "r1": 2,
+   "r2": 2,
+   "r3": 2
+  },
+  "I8": {
+   "r1": 2,
+   "r2": 2,
+   "r3": 2
+  },
+  "I9": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  },
+  "I10": {
+   "r1": 0,
+   "r2": 0,
+   "r3": 0
+  }
+ },
+ "judges": {
+  "S1": {
+   "N1": {
+    "met": false,
+    "evidence": "no verdict on 2025 vs 2021; price shown only as half-year averages (2021: 63 and 220; 2025: 151 and 133)"
+   },
+   "N2": {
+    "met": true,
+    "evidence": "price, conventional, imports and sum on the first screen"
+   },
+   "N3": {
+    "met": true,
+    "evidence": "table of highest-priced episodes"
+   },
+   "N4": {
+    "met": true,
+    "evidence": "'515, 19 Aug 2022' labelled"
+   },
+   "N5": {
+    "met": true,
+    "evidence": "units in headers, full dates"
+   },
+   "N6": {
+    "met": true,
+    "evidence": "only in a tooltip on the title, nothing hints at it"
+   },
+   "N7": {
+    "met": true,
+    "evidence": "count only in hover on an average line (S1 found it, neutral did not)"
+   },
+   "N8": {
+    "met": true,
+    "evidence": "no statistical terms"
+   }
+  },
+  "neutral": {
+   "N1": {
+    "met": false,
+    "evidence": "no verdict on 2025 vs 2021; price shown only as half-year averages (2021: 63 and 220; 2025: 151 and 133)"
+   },
+   "N2": {
+    "met": true,
+    "evidence": "price, conventional, imports and sum on the first screen"
+   },
+   "N3": {
+    "met": true,
+    "evidence": "table of highest-priced episodes"
+   },
+   "N4": {
+    "met": true,
+    "evidence": "'515, 19 Aug 2022' labelled"
+   },
+   "N5": {
+    "met": true,
+    "evidence": "units in headers, full dates"
+   },
+   "N6": {
+    "met": true,
+    "evidence": "only in a tooltip on the title, nothing hints at it"
+   },
+   "N7": {
+    "met": false,
+    "evidence": "count only in hover on an average line (S1 found it, neutral did not)"
+   },
+   "N8": {
+    "met": true,
+    "evidence": "no statistical terms"
+   }
+  }
+ },
+ "numbers": [
+  {
+   "what": "highest-dot label, 19 Aug 2022, EUR/MWh",
+   "shown": 515,
+   "truth": 515.1,
+   "tolerance": 0.5
+  },
+  {
+   "what": "half-year average label, low days Jul-Dec 2021, EUR/MWh",
+   "shown": 220,
+   "truth": 219.514,
+   "tolerance": 0.5
+  },
+  {
+   "what": "year average label, 2024 conventional, GWh/day",
+   "shown": 798,
+   "truth": 797.501,
+   "tolerance": 0.5
+  },
+  {
+   "what": "year average label, 2025 net imports, GWh/day",
+   "shown": 189,
+   "truth": 189.169,
+   "tolerance": 0.5
+  },
+  {
+   "what": "after hover dot: tooltip 12 Dec 2024 net imports, GWh/day",
+   "shown": 319,
+   "truth": 318.553,
+   "tolerance": 0.5
+  },
+  {
+   "what": "after hover dot: tooltip 12 Dec 2024 wind+solar % of grid load",
+   "shown": 3.4,
+   "truth": 3.439,
+   "tolerance": 0.05
+  },
+  {
+   "what": "after hover average segment: Days, low days Jan-Jun 2024",
+   "shown": 8,
+   "truth": 8.0,
+   "tolerance": 0
+  },
+  {
+   "what": "after hover title: low-day cut-off, % of grid load",
+   "shown": 18.9,
+   "truth": 18.871,
+   "tolerance": 0.05
+  },
+  {
+   "what": "after hover 8-17 Dec 2022 row: days lit in the price panel",
+   "shown": 10,
+   "truth": 10.0,
+   "tolerance": 0
+  },
+  {
+   "what": "after click 20-22 Dec 2021 row: highest lit dot read off price axis, EUR/MWh",
+   "shown": 432,
+   "truth": 431.97,
+   "tolerance": 5
+  }
+ ],
+ "page_errors": 0,
+ "notes": [
+  "Desktop 1440x800 only; no touch or narrow screen",
+  "Test marked assumed: the user has not confirmed items or needs",
+  "No contrast persona"
+ ],
+ "found": {
+  "G1": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G2": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  },
+  "G3": {
+   "r1": true,
+   "r2": false,
+   "r3": true
+  },
+  "G4": {
+   "r1": false,
+   "r2": false,
+   "r3": false
+  },
+  "G5": {
+   "r1": false,
+   "r2": false,
+   "r3": false
+  }
+ },
+ "craft": [
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "Every mark can be identified without going back and forth to a legend",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Panel titles name each dot series; single-entry average keys sit inside each panel; values are labelled directly."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Panel titles name each dot cloud; a one-entry average key sits in each panel's corner; averages carry value labels."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "The marks that answer the question stand out most",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Black average bars with bold values are the darkest marks in every chart, though orange import dots also draw the eye."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Heavy black average bars with bold values are the strongest marks across price, conventional and import panels."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "start",
+   "ask": "Views read against each other use the same colour, position and size for the same thing, and a scale that differs says so",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Bottom three share −200–1,400 scale and year positions; units titled; half-year versus year averages are labelled."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Three lower panels share scale, size and year positions; price's half-year versus year averages are stated in its key."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G1",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Tooltip covers the legend, table title and two row dates, but no dots or average bars; the lit dot stays visible."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Tooltip covers the price key, table title and two dates, but no compared dots or the highlighted row."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G1",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Hovered day is black, tooltip names 12 Dec 2024, and the 11–13 Dec 2024 row is shaded."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Hovered day turns black, tooltip names 12 Dec 2024, and the 11–13 Dec 2024 row is shaded."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G1",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Same day is black in price, conventional, imports and sum panels; its episode row is shaded."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Same day is black in price, conventional, imports and combined panels; its table episode is shaded."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G2",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "No popup appears; all lit and grey dots remain unobstructed."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "No floating readout appears; only the row shading and black dots, so nothing is covered."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G2",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Row 8–17 Dec 2022 is shaded and its days turn black."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Row 8–17 Dec 2022 is shaded and its days turn black in the charts."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G2",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Black episode days appear in price, conventional, imports and sum panels."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Black December 2022 dots appear in all four charts, matching the shaded row."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G3",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Chip '20–22 Dec 2021 ×', Reset link and a barred, shaded row show the selection."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Chip '20–22 Dec 2021 ×' with Reset at top; row shaded with a dark left bar."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G3",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Those days are black in all four charts and the table row stays marked."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "The episode's days are black in price, conventional, imports and combined panels, plus the marked row."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G4",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "'Days 8' box sits over the late-2024 price dots and crowds the €163 label."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "'Days 8' box sits over the second-half-2024 price dots, just below the €163 label."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G4",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "Hovered average bar is not highlighted; box says only 'Days 8', naming no period."
+    },
+    "craft": {
+     "met": false,
+     "evidence": "Hovered average segment is not highlighted; 'Days 8' names no period and floats by the neighbouring €163 cluster."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G4",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": false,
+     "evidence": "The segment's eight days are not lit in its own or any other panel, and nothing explains why."
+    },
+    "craft": {
+     "met": null,
+     "evidence": "Hover only shows a day count; nothing is picked, filtered or zoomed."
+    }
+   }
+  },
+  {
+   "part": "Layout",
+   "where": "G5",
+   "ask": "Hover text and readouts don't cover the marks being compared",
+   "judges": {
+    "neutral": {
+     "met": true,
+     "evidence": "Definition box covers only the panel's top edge and margin; no marks hidden."
+    },
+    "craft": {
+     "met": true,
+     "evidence": "Definition box sits under the title, over the panel's top edge only; no marks hidden."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G5",
+   "ask": "The page shows what is now selected or filtered; for a zoom or pan, the changed axis is enough",
+   "judges": {
+    "neutral": {
+     "met": null,
+     "evidence": "Hovering the title only shows a definition; nothing is selected, filtered or zoomed."
+    },
+    "craft": {
+     "met": null,
+     "evidence": "Title hover shows a definition; nothing is selected or filtered."
+    }
+   }
+  },
+  {
+   "part": "Interaction",
+   "where": "G5",
+   "ask": "What is picked, filtered or zoomed in one view shows in every other view of the same items, or it is plain why not (an overview keeps the full range)",
+   "judges": {
+    "neutral": {
+     "met": null,
+     "evidence": "Nothing is picked by the title hover, so there is nothing to link across views."
+    },
+    "craft": {
+     "met": null,
+     "evidence": "Title hover picks no items, so there is nothing to link across views."
+    }
+   }
+  }
+ ]
+}

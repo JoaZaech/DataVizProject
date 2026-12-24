@@ -1,0 +1,78 @@
+/* Where Q4's design differs from the kit's usual behaviour. */
+
+/* a key, not a switch: a swatch without a tick */
+.k-legend { justify-content: flex-end; }
+.k-legend .k-item { cursor: default; margin-left: 0; }
+.k-legend .k-item:hover { background: none; }
+.k-legend .k-check::after { display: none; }
+
+/* one year is always selected, shown by the shading and the list headings: no chip */
+.k-chip { display: none !important; }
+
+.k-body :is(g.year, g.pick) { cursor: pointer; }
+/* the linked neighbour has to be found at a glance, more than the row tint alone gives */
+.k-body g.row.echo > text.name { font-weight: 600; fill: var(--head); }
+
+/* narrow window: the yearly labels need their column, and the Net list can give up some width */
+@media (max-width: 1199px) and (min-width: 1000px) {
+  main.k-page .k-stage { grid-template-columns: minmax(290px, 1fr) minmax(0, 1.15fr) minmax(0, 1.45fr); }
+}
+/* short window: lower row minima, so all rankings stay in one window */
+@media (max-height: 719px) and (min-width: 1000px) {
+  main.k-page .k-stage { grid-template-rows: auto minmax(200px, 1fr) minmax(264px, 1.3fr); }
+}
+/* below this width three ranked lists no longer fit side by side: stack, as the kit does from 800px down */
+@media (max-width: 999px) {
+  main.k-page { height: auto; min-height: 0; }
+  main.k-page .k-stage { grid-template: none; }
+  main.k-page .k-stage > * { grid-area: auto !important; }
+  main.k-page .k-body { flex: none; height: 320px; }
+}
+
+/* two views on one page */
+.tabs button, .all { padding: 5px 12px; color: var(--text); background: var(--surface); border: 0; cursor: pointer; }
+.tabs button + button { border-left: 1px solid var(--line); }
+.all { height: 32px; border: 1px solid var(--line); border-radius: 6px; }
+:is(.tabs button, .all)[aria-pressed="true"] { background: var(--strong); color: #fff; }
+:is(.tabs button, .all):focus-visible { outline: 2px solid var(--strong); outline-offset: 2px; }
+.pickers { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+
+@media (min-width: 1000px) {
+  main.k-page[data-tab="overview"] .k-stage { grid-template-areas: "legend legend legend" "yearly monthly monthly" "imports exports net"; }
+  /* the analysis is taller than a window: it scrolls */
+  main.k-page[data-tab="analysis"] { height: auto; min-height: 100%; }
+  main.k-page[data-tab="analysis"] .k-stage { flex: none; grid-template-areas: "legend legend legend" "figures figures figures" "timeline timeline timeline" "supply supply price" "gap wind demand"; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto auto 230px 390px auto; }
+}
+/* three tables side by side need the width: otherwise one per row */
+@media (max-width: 1279px) and (min-width: 1000px) {
+  main.k-page[data-tab="analysis"] .k-stage { grid-template-areas: "legend legend legend" "figures figures figures" "timeline timeline timeline" "supply supply supply" "price price price" "gap gap gap" "wind wind wind" "demand demand demand"; grid-template-rows: auto auto 230px 390px 280px auto auto auto; }
+}
+@media (max-width: 999px) {
+  main.k-page[data-tab="analysis"] .k-body { height: 320px; }
+  main.k-page[data-tab="analysis"] :is([data-panel="figures"], [data-panel="gap"], [data-panel="wind"], [data-panel="demand"]) { height: auto; }
+}
+
+/* the window of months */
+.k-body rect.handle { fill: var(--strong); pointer-events: none; }
+.k-body rect.over { outline: none; touch-action: none; }
+.k-body rect.over:focus-visible { stroke: var(--strong); stroke-width: 2; }
+
+/* generation, demand, price */
+.k-body line.demand { stroke: var(--head); stroke-width: 2; }
+.k-body path.line { fill: none; stroke-width: 1.8; }
+
+/* figures */
+.cards { display: flex; flex-wrap: wrap; gap: 10px 48px; padding-bottom: 4px; }
+
+/* days sorted by one factor */
+table.bands { width: 100%; border-collapse: collapse; white-space: nowrap; }
+.bands th, .bands td { padding: 5px 0 5px 8px; text-align: right; font-weight: 400; border-bottom: 1px solid var(--grid); }
+.bands thead th { color: var(--muted); }
+.bands th:first-child { padding-left: 0; text-align: left; }
+.bands thead th:first-child { color: var(--head); font-weight: 600; }
+.bands .share strong { color: var(--head); }
+.bands .share span { color: var(--muted); }
+.bands td.bar { position: relative; width: 24%; min-width: 56px; }
+.bands td.bar::before { content: ""; position: absolute; left: calc(50% + 4px); top: 0; bottom: 0; border-left: 1px solid var(--strong); }
+.bands td.bar b { position: absolute; top: 9px; height: 10px; margin-left: 4px; }
+.bands tr.none { opacity: .5; }

@@ -1,0 +1,11 @@
+/* Marks of this page; everything shared comes from the kit. */
+.k-body .months { fill: none; stroke-width: 1.5; stroke-linejoin: round; }
+.k-body .mean { stroke-width: 3.5; }
+.k-body .exit path { fill: var(--strong); }
+.k-body .exit text { fill: var(--head); }
+.k-body .cross line { stroke: var(--strong); stroke-width: 1; }
+.k-body .cross circle { stroke: var(--surface); stroke-width: 1.5; }
+.k-body .cross, .k-body .exit { pointer-events: none; }
+.k-body rect.surface:focus-visible { outline: 2px solid var(--strong); outline-offset: -2px; }
+.k-body g.row:focus-visible rect.bar { stroke: var(--strong); stroke-width: 2; }
+.k-body g.row:focus-visible { outline: none; }
